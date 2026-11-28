@@ -1,36 +1,103 @@
-# IoC (Inversion of Control) AND Dependency Injection (DI)
+
 
 ============================================================
-1. INTRODUCTION
+ SPRING IoC CONTAINER
 ============================================================
 
-Spring Framework ka main objective application ko loosely coupled banana hai.
+Spring IoC Container is responsible for creating,
+configuring, initializing and managing Spring Beans
+and their dependencies.
 
-Loosely Coupled ka matlab:
-Ek class dusri class par depend toh karti hai, lekin uska object create karne aur manage karne ki responsibility khud nahi leti.
+EXPLANATION:
+	Spring IoC Container objects create aur manage karta hai.
 
-Spring Framework mein IoC aur DI isi concept ko achieve karne mein help karte hain.
+	Developer ko configuration ke through batana hota hai
+	ki kaunse objects ko Spring Container ke through manage
+	karwana hai.
+
+Spring Container ki responsibilities:
+
+	1. Objects create karna.
+	2. Objects initialize karna.
+	3. Dependencies inject karna.
+	4. Bean lifecycle manage karna.
+
+CONFIGURATION METHODS:
+	Spring mein configuration ke liye hum use kar sakte hain:
+
+	1. XML-based Configuration.
+	2. Annotation-based Configuration.
+	3. Java-based Configuration.
+
+Modern Spring applications mein annotation aur
+Java-based configuration commonly use hoti hai.
+
+
+4. APPLICATION CONTEXT
+------------------------------------------------------------
+	ApplicationContext is an advanced IoC Container interface
+	provided by the Spring Framework.
+
+Spring Container ke two important interfaces hain:
+
+	1. BeanFactory:
+   		Basic IoC Container.
+
+	2. ApplicationContext:
+   		Advanced IoC Container that provides BeanFactory
+   		functionality along with additional features.
+
+Spring Boot applications generally use ApplicationContext.
+
+
+5. OBJECT VS SPRING BEAN
+------------------------------------------------------------
+
+	A Java object that is created and managed by the Spring
+	IoC Container is called a Spring Bean.
+
+EXPLANATION:
+	Normal Java mein hum objects create karte hain using
+	the new keyword.
+
+	Lekin jab kisi object ko Spring IoC Container create
+	aur manage karta hai, toh us object ko Spring Bean
+	kehte hain.
+
+IMPORTANT:
+	Every Spring Bean is an object, but every Java object
+	is not a Spring Bean.
+
 
 ============================================================
-2. IoC (INVERSION OF CONTROL)
+1. IoC (INVERSION OF CONTROL)
 ============================================================
 
 Definition:
-IoC is a design principle in which the control of creating, managing and providing objects is transferred from the programmer to the Spring IoC Container.
+	IoC is a design principle in which the control of creating, managing and providing objects is transferred from the programmer to the Spring IoC Container.
 
-HINGLISH EXPLANATION:
+EXPLANATION:
+	Normally Java mein jab hume kisi class ka object chahiye hota hai, toh 
+	hum(programmer) khud new keyword use karke object create karte hain.
 
-Normally Java mein jab hume kisi class ka object chahiye hota hai, toh hum khud new keyword use karke object create karte hain.
+	Lekin Spring Framework mein object create karne, manage karne aur required class ko object 
+	provide karne ki responsibility Spring Container leta hai.
 
-Lekin Spring Framework mein object create karne, manage karne aur required class ko object provide karne ki responsibility Spring Container leta hai.
+	Yaani object creation ka control programmer ke haath se Spring Container ke paas chala jata hai.
+	Isi ko Inversion of Control kehte hain.
 
-Yaani object creation ka control programmer ke haath se Spring Container ke paas chala jata hai.
+	In simple words, giving the control of creating and managing objects to the Spring 
+	IoC Container is called Inversion of Control.
 
-Isi ko Inversion of Control kehte hain.
+NOTE:
+	IoC is a design principle, and Spring IoC Container(also called as as spring container/IoC container) 
+	is the mechanism that implements  IoC .
 
-------------------------------------------------------------
+
+
+---------------------------------------
 WITHOUT IoC (NORMAL JAVA)
-------------------------------------------------------------
+---------------------------------------
 
 class Student {
 
@@ -73,9 +140,9 @@ EXPLANATION:
 Yahan object creation ka control programmer ke paas hai.
 
 
-------------------------------------------------------------
+-----------------------------------------
 WITH IoC (SPRING FRAMEWORK)
-------------------------------------------------------------
+-----------------------------------------
 
 Spring Framework mein object ko Bean kaha jata hai.
 
@@ -103,14 +170,11 @@ DIAGRAM:
 
 EXPLANATION:
 
-1. Hum Spring Container ko batate hain ki Student class ka object manage karna hai.
-2. Spring Container Student class ka object create karta hai.
-3. Spring Container object ko Bean ke form mein manage karta hai.
-4. Jab application ko Student object chahiye hota hai, Spring provide karta hai.
+	1. Hum Spring Container ko batate hain ki Student class ka object manage karna hai.
+	2. Spring Container Student class ka object create karta hai.
+	3. Spring Container object ko Bean ke form mein manage karta hai.
+	4. Jab application ko Student object chahiye hota hai, Spring provide karta hai.
 
-IMPORTANT:
-
-IoC is a design principle, and Spring IoC Container is the mechanism that implements it.
 
 
 ============================================================
@@ -149,117 +213,148 @@ ApplicationContext commonly used IoC Container hai.
 ============================================================
 4. DEPENDENCY INJECTION (DI)
 ============================================================
+=>Defination(concept) of Dependency Injection:
 
-Definition:
+	Dependency Injection is a technique in which the required dependency object 
+	is provided to a class from outside instead of creating it inside the class.
 
-Dependency Injection is a technique in which the required dependency object is provided to a class from outside instead of creating it inside the class.
-
-HINGLISH EXPLANATION:
-
-Dependency ka matlab hota hai kisi class ka dusri class par depend hona.
-
-Example:
-
-Ek Student class hai jisko study karne ke liye Book object ki requirement hai.
-
-Yahan Student class, Book class par dependent hai.
-
-Normally hum Student class ke andar hi Book ka object create kar sakte hain.
-
-Lekin Spring mein hum Book ka object bahar se Student class ko provide kar sakte hain.
-
-Isi process ko Dependency Injection kehte hain.
+DI ka simple meaning hai: 
+	Agar ek class ko kaam(operation or business logic) karne(perform) ke liye kisi doosri class ke object ki zarurat hai,
+	toh pehli class khud us object ko create nahi karegi. Uske bajaye, required object usko bahar se provide kiya jayega.
 
 
-------------------------------------------------------------
+=>Defination(concept) of DEPENDENCY:
+
+	If one class requires an object of another class to perform a particular operation or business logic, 
+	then the first class is said to be dependent on the second class. The required object is called a Dependency.
+
+Explanation:
+	Agar ek class ko apna koi operation ya business logic perform karne ke liye doosri class ke 
+	object ki zarurat padti hai,toh pehli class doosri class par dependent hoti hai.
+
+EXAMPLE:
+	->Suppose we have two classes:
+	  1)Car
+	  2)Engine
+
+	Car class requires an Engine object to perform its functionality.
+	Therefore we can say that:
+		Car   -> is Dependent Class	
+		Engine -> is Dependency class
+
+	In simple words, Car class is dependent on Engine class.
+	
+=>Defination(concept) OF INJECTION:
+	Injection is the process of providing a required dependency object to a dependent class 
+	from an external source instead of allowing the dependent class to create that object by itself.
+
+Explanation:
+	Jab ek dependent class ko apni required dependency ka object khud create karne ke bajaye bahar se provide kiya jata hai, toh is process ko Injection kehte hain.
+	
+	EXAMPLE-1:
+		Suppose we have two classes:
+		1. Car
+		2. Engine
+		Car class requires an Engine object to perform its functionality.
+		Instead of creating the Engine object inside the Car class, we provide the Engine object from outside.
+
+		Therefore, we can say that:
+		- Car → Dependent Class
+		- Engine → Dependency
+		- Providing Engine object to Car from outside → Injection
+	In simple words, Car class ko Engine object bahar se provide karna is called Injection.
+
+
+	EXAMPLE-2:
+		Ek Student class hai jisko study karne ke liye Book object ki requirement hai.
+		Yahan Student class, Book class par dependent hai.
+		Normally hum Student class ke andar hi Book ka object create kar sakte hain.
+		Lekin Spring mein hum Book ka object bahar se Student class ko provide kar sakte hain.
+		Isi process ko Dependency Injection kehte hain.
+
+
 WITHOUT DEPENDENCY INJECTION
-------------------------------------------------------------
 
-class Book {
+	class Book {
 
-    void read() {
-        System.out.println("Reading Book");
-    }
-}
+    			void read() {
+        		System.out.println("Reading Book");
+    			}
+		}
 
-class Student {
+	class Student {
 
-    Book b = new Book();
+    		Book b = new Book();  // manually creating object
 
-    void study() {
-        b.read();
-        System.out.println("Student is studying");
-    }
-}
+    		void study() {
+        		b.read();
+        		System.out.println("Student is studying");
+    			}
+		}
 
-public class Main {
+	public class Main {
 
-    public static void main(String[] args) {
+    			public static void main(String[] args) {
 
-        Student s = new Student();
+        		Student s = new Student();
 
-        s.study();
-    }
-}
+        		s.study();
+    			}
+		}
 
 
-DIAGRAM:
+		DIAGRAM:
 
-       Student Class
-             |
-             |
-        new Book()
-             |
-             v
-         Book Object
+       		Student Class
+           	  	 |
+            		 |
+        		new Book()
+                 |
+                 v
+            Book Object
 
 
 EXPLANATION:
 
-1. Student class khud Book ka object create kar rahi hai.
-2. Student class directly Book class par dependent hai.
-3. Agar future mein Book ki jagah EBook use karni ho toh Student class mein changes karne pad sakte hain.
+	1. Student class khud Book ka object create kar rahi hai.
+	2. Student class directly Book class par dependent hai.
+	3. Agar future mein Book ki jagah EBook use karni ho toh Student class mein changes karne pad sakte hain.
+	  Yahan tight coupling hai.
 
-Yahan tight coupling hai.
 
-
-------------------------------------------------------------
 WITH DEPENDENCY INJECTION
-------------------------------------------------------------
 
-class Book {
+	class Book {
 
-    void read() {
-        System.out.println("Reading Book");
-    }
-}
+    		void read() {
+    	    		System.out.println("Reading Book");
+    			}
+		}
 
-class Student {
+	class Student {
 
-    Book b;
+    		Book b;
 
-    // Constructor Injection
-    Student(Book b) {
-        this.b = b;
-    }
+    		  // Constructor Injection 
+    			Student(Book b) {
+        			this.b = b;
+    			}
 
-    void study() {
-        b.read();
-        System.out.println("Student is studying");
-    }
-}
+    			void study() {
+        			b.read();
+        			System.out.println("Student is studying");
+    				}
+			}
 
-public class Main {
+	public class Main {
 
-    public static void main(String[] args) {
+    		public static void main(String[] args) {
 
-        Book b = new Book();
-
-        Student s = new Student(b);
-
-        s.study();
-    }
-}
+        		Book b = new Book();
+	        Student s = new Student(b);
+	        s.study();
+    			}
+		}
 
 
 DIAGRAM:
@@ -284,21 +379,124 @@ DIAGRAM:
 
 EXPLANATION:
 
-1. Main class Book ka object create karti hai.
-2. Book object Student class ke constructor mein pass hota hai.
-3. Student class us object ko use karti hai.
-4. Student class khud Book ka object create nahi karti.
+	1. Main class Book ka object create karti hai.
+	2. Book object Student class ke constructor mein pass hota hai.
+	3. Student class us object ko use karti hai.
+	4. Student class khud Book ka object create nahi karti.
+	 Yahan dependency bahar se provide ki ja rahi hai.
 
-Yahan dependency bahar se provide ki ja rahi hai.
-
-IMPORTANT:
-
-Is example mein DI manually perform kiya gaya hai. Spring IoC Container bhi isi tarah dependencies provide karta hai, lekin object creation aur management bhi khud handle karta hai.
+NOTE:
+	Is example mein DI manually perform kiya gaya hai. Spring IoC Container bhi isi 
+	tarah dependencies provide karta hai, lekin object creation aur management bhi khud handle karta hai.
 
 
-============================================================
+
+=>External source means:
+	An external source is a class or component outside the
+	dependent class that creates and provides the required
+	dependency object to it.
+
+Explanation:
+	External source ka matlab hai koi aisi class ya component
+	jo dependent class ke bahar hota hai aur required dependency
+	object create karke dependent class ko provide karta hai.
+
+REMEMBER:
+
+	- Main Class and Factory Class -> Manual DI examples.
+	- Spring IoC Container -> Manages DI automatically in Spring.
+
+
+=>EXAMPLES OF EXTERNAL SOURCES
+
+	1) MAIN CLASS (Manual Dependency Injection)
+
+		- Main class ke main() method mein required dependency ka
+  	  	  object create kiya jata hai.
+
+		- Us object ko dependent class ke constructor ya setter
+  	  	  method ke through pass kiya jata hai.
+
+		- Yahan Main class external source ka kaam karti hai.
+
+		Example:
+			Engine e = new Engine();
+			Car c = new Car(e);
+
+		Yahan Main class ne Engine object create karke Car class ko provide kiya.
+
+
+	2) SPRING IoC CONTAINER (Spring Dependency Injection)
+
+		- Spring IoC Container required objects (Beans) create
+  		  aur manage karta hai.
+
+		- Jab ek Bean(object) ko doosre Bean(object) ki zarurat hoti hai, toh
+  		  Spring Container required dependency inject karta hai.
+
+		- Yahan Spring IoC Container external source ka kaam karta hai.
+
+		Example:
+
+		@Component
+		class Engine { }
+
+		@Component
+		class Car {
+
+    			private Engine engine;
+
+    			Car(Engine engine) {
+        			this.engine = engine;
+    			}
+		}
+
+		Yahan Spring Container Engine Bean create karke Car Bean
+		ke constructor mein inject karta hai.
+
+
+
+	3) FACTORY CLASS (Factory-Based Dependency Injection)
+
+		- Factory class ka main purpose required objects create
+  		  karna hota hai.
+
+		- Factory class dependency object create karke dependent
+  		  class ko provide kar sakti hai.
+
+		- Yahan Factory class external source ka kaam karti hai.
+
+		Example:
+
+		class Engine { }
+
+		class EngineFactory {
+
+    			public static Engine createEngine() {
+        		return new Engine();
+   			 }
+		}
+
+		class Car {
+
+    			Engine engine;
+
+    			Car(Engine engine) {
+        		this.engine = engine;
+    			}
+		}
+
+		Main Method:
+
+		Engine e = EngineFactory.createEngine();
+		Car c = new Car(e);
+
+		Yahan EngineFactory ne Engine object create kiya aur
+		Main class ne us object ko Car mein pass kiya.
+
+
+
 5. TYPES OF DEPENDENCY INJECTION
-============================================================
 
 Spring Framework mein mainly 3 types ki Dependency Injection hoti hain.
 
@@ -437,12 +635,9 @@ DIAGRAM:
 
 
 EXPLANATION:
-
-IoC batata hai ki object creation aur management ka control programmer se framework ke paas hona chahiye.
-
-DI ek technique hai jiske through framework required dependencies objects ko classes mein provide karta hai.
-
-Dono milkar application ko loosely coupled aur maintainable banate hain.
+	IoC batata hai ki object creation aur management ka control programmer se framework ke paas hona chahiye.
+	DI ek technique hai jiske through framework required dependencies objects ko classes mein provide karta hai.
+	Dono milkar application ko loosely coupled aur maintainable banate hain.
 
 
 ============================================================
@@ -469,28 +664,4 @@ Q5. Which Dependency Injection is recommended in Spring?
 
 Constructor Injection is generally recommended for required dependencies.
 
-============================================================
-8. FINAL SUMMARY
-============================================================
-
-IoC:
-Object creation aur management ka control Spring Container ko dena.
-
-DI:
-Required object ko ek class mein bahar se provide karna.
-
-Spring IoC Container:
-Objects create, configure aur manage karta hai aur dependencies inject karta hai.
-
-Spring Bean:
-Spring Container ke dwara managed object.
-
-Remember:
-
-IoC = Who controls object creation?
-
-DI = How does a class receive its dependencies?
-
-============================================================
-END OF NOTES
-============================================================
+=
