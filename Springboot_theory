@@ -1,4 +1,6 @@
-
+										==================================
+													SPRINGBOOT
+										==================================
 
 ============================================================
 1. IoC (INVERSION OF CONTROL)
@@ -112,10 +114,9 @@ EXPLANATION:
 ============================================================
 2. SPRING IoC CONTAINER
 ============================================================
-
-Spring IoC Container is responsible for creating,
-configuring, initializing and managing Spring Beans
-and their dependencies.
+	Spring IoC Container is responsible for creating, configuring, initializing, managing 
+	and destroying Spring Beans. It also manages the dependencies between these beans and 
+	performs Dependency Injection (DI) wherever required.
 
 EXPLANATION:
 	Spring IoC Container objects create aur manage karta hai.
