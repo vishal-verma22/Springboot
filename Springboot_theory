@@ -494,6 +494,84 @@ REMEMBER:
 		Yahan EngineFactory ne Engine object create kiya aur
 		Main class ne us object ko Car mein pass kiya.
 
+=>Q:Now the question is ki depedency injection kon  inject krta hai?
+
+	->The answer depends on whether we are using normal Java or the Spring Framework.
+
+	1. Normal Java:
+   		Main class manually dependency inject karti hai.
+
+	2. Spring Framework:
+   		Spring IoC Container automatically dependency injection manage karta hai.
+
+1) IN NORMAL JAVA (MANUAL DEPENDENCY INJECTION)
+
+	In normal Java, the Main class is responsible for injecting
+	the dependency into the dependent class.
+
+	Example:
+
+	class Engine {	}
+
+	class Car {
+
+    		Engine engine;
+	
+    		Car(Engine engine) {
+      	  this.engine = engine;
+    		}
+	}
+
+	public class Main {
+
+    		public static void main(String[] args) {
+	
+    		    // Creating Engine object
+        			Engine e = new Engine();
+
+        	  // Injecting Engine object into Car
+        		Car c = new Car(e);
+    		}
+	}
+
+EXPLANATION:
+	1. Main class Engine ka object create karti hai.
+	2. Main class Engine object ko Car ke constructor
+   	   mein pass karti hai.
+	3. Car class ko uski required dependency mil jaati hai.
+
+	Therefore: Main Class -> Performs Dependency Injection.
+
+
+2) IN SPRING FRAMEWORK (SPRING DEPENDENCY INJECTION)
+
+	In Spring Framework, the Spring IoC Container is responsible for creating, managing and injecting
+	dependencies into Spring Beans.
+
+	Example:
+
+	@Component
+	class Engine { }
+
+	@Component
+	class Car {
+
+    		private Engine engine;
+
+    		Car(Engine engine) {
+        		this.engine = engine;
+    			}
+		}
+
+EXPLANATION:
+
+	1. Spring IoC Container Engine aur car ka object create karta hai.
+	2. Spring Container Engine object ko Car ke constructor
+       mein automatically inject karta hai.
+	
+	Therefore: Spring IoC Container -> Performs Dependency Injection.
+
+
 
 
 5. TYPES OF DEPENDENCY INJECTION
