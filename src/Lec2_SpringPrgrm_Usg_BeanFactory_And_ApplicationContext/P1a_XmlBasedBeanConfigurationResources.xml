@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- Object 1 -->
+	<bean
+		class="Lec2_SpringPrgrm_Usg_BeanFactory_And_ApplicationContext.P1a_PrgmUsgBeanfactoryXmlBasedConfigurationAcessingMethod"
+		id="studObj1">
+		<property name="id" value="1">
+
+		</property>
+		<property name="name" value="rohan">
+
+		</property>
+		<property name="branch" value="comp">
+
+		</property>
+
+
+
+	</bean>
+
+
+	<!-- Object 2 -->
+	<bean
+		class="Lec2_SpringPrgrm_Usg_BeanFactory_And_ApplicationContext.P1a_PrgmUsgBeanfactoryXmlBasedConfigurationAcessingMethod"
+		name="studObj2">
+		<property name="id" value="2" />
+		<property name="name" value="Rahul" />
+		<property name="branch" value="IT" />
+	</bean>
+
+
+</beans>
