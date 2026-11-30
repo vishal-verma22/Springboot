@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Spring Beans namespace aur XML schema define kar rahe hain -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+    Bean(object) define kar rahe hain.
+    class = Kis Java class ka object create karna hai.
+    name = Bean ka ID, jisse getBean() se retrieve karenge.
+    -->
+    <bean class="Lec2_SpringPrgrm_Usg_BeanFactory_And_ApplicationContext.P1_StudentSpringPrgmUsgBeanfactoryXmlBasedConfiguration"
+          name="studBean1">
+
+        <!-- Student class ke setter methods call karke values set hongi -->
+        <property name="id" value="2"/>
+        <property name="name" value="vishal"/>
+        <property name="branch" value="computer"/>
+
+    </bean>
+
+</beans>
