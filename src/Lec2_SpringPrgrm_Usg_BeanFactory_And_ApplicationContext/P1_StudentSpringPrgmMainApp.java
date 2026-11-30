@@ -24,18 +24,22 @@ Spring IoC Container ke mainly 2 types hote hain:
 1. BeanFactory
 2. ApplicationContext
 
-
-                    SPRING IoC CONTAINER
-                            |
-              -----------------------------
-              |                           |
-          BeanFactory              ApplicationContext
-              |                           |
-        Basic Container             Advanced Container
-              |                           |
-        XmlBeanFactory          ClassPathXmlApplicationContext
-                                AnnotationConfigApplicationContext
-
+                  SPRING IoC CONTAINER
+                          |
+                    BeanFactory
+                     (Interface)
+                          |
+              -------------------------
+              |                       |
+         XmlBeanFactory        ApplicationContext
+             (Class)             (Sub-Interface)
+               |                       |
+          Basic Container        Advanced Container
+                                      |
+                         -------------------------
+                         |                       |
+             ClassPathXmlApplicationContext  AnnotationConfigApplicationContext
+                       (Class)                    (Class)
 
 1. BeanFactory:
 
