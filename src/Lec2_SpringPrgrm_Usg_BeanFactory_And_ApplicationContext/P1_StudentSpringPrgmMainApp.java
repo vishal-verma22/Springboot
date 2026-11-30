@@ -9,6 +9,7 @@ Is program mein hum Spring Framework ke BeanFactory IoC Container
 aur XML-based configuration ka use karke Student bean ko retrieve
 karenge aur uska data display karenge.
 
+here we not access the getter setter method only we acess the display method
 
 ====================================================================
 
