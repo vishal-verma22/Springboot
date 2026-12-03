@@ -5,6 +5,8 @@ public class P1_UsgNameAttributeWithXmlBasedConfigurationAndApplicationContext {
 	String name;
 	int rollno;
 	String branch;
+	
+	
 	public String getName() {
 		return name;
 	}
@@ -17,10 +19,10 @@ public class P1_UsgNameAttributeWithXmlBasedConfigurationAndApplicationContext {
 	public void setRollno(int rollno) {
 		this.rollno = rollno;
 	}
-	public String getComputer() {
+	public String getBranch() {
 		return branch;
 	}
-	public void setComputer(String computer) {
+	public void setBranch(String computer) {
 		this.branch = computer;
 	}
 	

@@ -5,7 +5,7 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 	<bean
-		class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass/P1_UsgNameAttributeWithXmlBasedConfigurationAndApplicationContext"
+		class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P1_UsgNameAttributeWithXmlBasedConfigurationAndApplicationContext"
 		name="studObj1">
 		<property name="name" value="vishal">
 
