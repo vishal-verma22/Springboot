@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+        Demonstrating Giving Same Name to Different Beans
+        in XML-Based Configuration.
+
+        Both bean definitions are given the same name: studObj1.
+
+        Spring allows bean definition overriding by default.
+        Therefore, the second bean definition overrides the first one.
+    -->
+
+    <!-- First Bean Definition -->
+
+    <bean
+        class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext"
+        name="studObj1">
+
+        <property name="empName" value="Sanika"></property>
+        <property name="empId" value="1"></property>
+        <property name="companyName" value="Google"></property>
+        <property name="salary" value="1200"></property>
+
+    </bean>
+
+
+    <!-- Second Bean Definition with Same Name -->
+
+    <bean
+        class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext"
+        name="studObj1">
+
+        <property name="empName" value="Rahul"></property>
+        <property name="empId" value="2"></property>
+        <property name="companyName" value="Microsoft"></property>
+        <property name="salary" value="2000"></property>
+
+    </bean>
+
+</beans>
