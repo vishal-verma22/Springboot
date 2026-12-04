@@ -1,0 +1,97 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+        Demonstrating Separation of Multiple Name Attribute Values
+        in XML Resource File.
+
+        We can provide multiple names (aliases) in the name attribute
+        of the bean tag.
+
+        We can separate multiple bean names using:
+
+        1. Space ( )
+        2. Comma (,)
+        3. Semicolon (;)
+		4. Mixed Separators (Space, Comma and Semicolon together)
+
+    -->
+
+
+    <!-- ====================================================== -->
+    <!-- Separated using Space                                  -->
+    <!-- ====================================================== -->
+
+    <bean
+        class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext"
+        name="studObj1 studObj2 studObj3">
+
+        <property name="empName" value="sanika"></property>
+        <property name="empId" value="1"></property>
+        <property name="companyName" value="Google"></property>
+        <property name="salary" value="1200"></property>
+
+    </bean>
+
+
+    <!-- ====================================================== -->
+    <!-- Separated using Comma (,)                              -->
+    <!-- ====================================================== -->
+
+    <!--
+    <bean
+        class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext"
+        name="studObj1,studObj2,studObj3">
+
+        <property name="empName" value="sanika"></property>
+        <property name="empId" value="1"></property>
+        <property name="companyName" value="Google"></property>
+        <property name="salary" value="1200"></property>
+
+    </bean>
+    -->
+
+
+    <!-- ====================================================== -->
+    <!-- Separated using Semicolon (;)                          -->
+    <!-- ====================================================== -->
+
+    <!--
+    <bean
+        class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext"
+        name="studObj1;studObj2;studObj3">
+
+        <property name="empName" value="sanika"></property>
+        <property name="empId" value="1"></property>
+        <property name="companyName" value="Google"></property>
+        <property name="salary" value="1200"></property>
+
+    </bean>
+    -->
+
+
+    <!-- ====================================================== -->
+    <!-- Separated using Mixed Separators                       -->
+    <!-- ====================================================== -->
+
+    <!--
+    <bean
+        class="Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass.P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext"
+        name="studObj1;studObj2 studObj3,studObj4">
+
+        <property name="empName" value="sanika"></property>
+        <property name="empId" value="1"></property>
+        <property name="companyName" value="Google"></property>
+        <property name="salary" value="1200"></property>
+
+    </bean>
+    -->
+
+
+</beans>
