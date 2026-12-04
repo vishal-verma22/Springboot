@@ -1,6 +1,8 @@
 
 package Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass;
 
+import org.springframework.context.ApplicationContext;
+
 // Demonstrating Same Value for ID and Name Attributes
 // Given to a Single Bean in XML-Based Configuration
 // we can also give same id value and same name value  in an bean object
@@ -27,7 +29,7 @@ public class P5_DemonstratingSameValueForIdAndNameAttributesGivenToABeanMainApp 
 
 	public static void main(String args[]) {
 
-		ClassPathXmlApplicationContext container = new ClassPathXmlApplicationContext(
+		ApplicationContext container = new ClassPathXmlApplicationContext(
 				"/Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass/P5_SameValueForIdAndNameAttributesGivenToABeanInXmlBasedApplicationContextConfigurationResources.xml");
 		P5_SameValueForIdAndNameAttributesInXmlBasedConfigurationAndApplicationContext emp1 = (P5_SameValueForIdAndNameAttributesInXmlBasedConfigurationAndApplicationContext) container
 				.getBean("studObj1");
