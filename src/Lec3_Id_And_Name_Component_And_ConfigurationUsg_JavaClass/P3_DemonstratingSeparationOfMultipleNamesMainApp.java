@@ -37,6 +37,7 @@ public class P3_DemonstratingSeparationOfMultipleNamesMainApp {
 				"Lec3_Id_And_Name_Component_And_ConfigurationUsg_JavaClass/P2_MultipleNameAttributeInXmlBasedApplicationContextConfigurationResources.xml");
 		P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext emp1 = (P2_UsgMultipleNameAttributeInXmlBasedConfigurationAndApplicationContext) container
 				.getBean("studObj4");
+		
 		emp1.display();
 
 		
