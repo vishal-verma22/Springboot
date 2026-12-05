@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <!-- teacher object -1 -->
+     <bean class="Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn.P1_TeacherPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="teacherObj1">
+  	
+  <property  name="teacherid" value="001" ></property>
+    <property  name="teacherName" value="sanika jadhav" ></property>
+    <property  name="teacherExperience" value="05" ></property>
+    <property  name="teachingSubject" value="Math-1" ></property>
+    
+  
+    </bean>
+    
+      
+    <!-- teacher object -1 -->
+     <bean class="Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn.P1_TeacherPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="teacherObj2">
+  	
+  <property  name="teacherid" value="002" ></property>
+    <property  name="teacherName" value="khushi choudhary" ></property>
+    <property  name="teacherExperience" value="03" ></property>
+    <property  name="teachingSubject" value="Physic" ></property>
+    
+  
+    </bean>
+    
+
+</beans>

@@ -1,0 +1,5 @@
+package Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn;
+
+public class P2_PrgmOfMultipleJavaResourceConfigurationAndApplicationContext {
+
+}

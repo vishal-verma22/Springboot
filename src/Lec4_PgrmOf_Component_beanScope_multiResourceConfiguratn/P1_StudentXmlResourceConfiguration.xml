@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <!-- Student object -1 -->
+     <bean class="Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn.P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="studObj1">
+  	
+  <property  name="studentId" value="01" ></property>
+    <property  name="studentAge" value="23" ></property>
+    <property  name="studentName" value="vishal verma" ></property>
+    <property  name="studentBranch" value="computer Engg" ></property>
+        <property  name="studentCollege" value="Scoe" ></property>
+    
+  
+    </bean>
+    
+    
+    
+    <!-- Student object -2 -->
+     <bean class="Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn.P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="studObj2">
+  	
+  <property  name="studentId" value="02" ></property>
+    <property  name="studentAge" value="13" ></property>
+    <property  name="studentName" value="rohan singh" ></property>
+    <property  name="studentBranch" value="Aiml Engg" ></property>
+        <property  name="studentCollege" value="Acp patil" ></property>
+    
+  
+    </bean>
+
+</beans>
