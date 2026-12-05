@@ -1,7 +1,8 @@
 package Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn;
 
-/*
- * Problem Statement:
+//Note: We used the same Student and Teacher JavaBean classes which were created in P1.
+
+/* Problem Statement:
  *
  * In this program, we create a single XML configuration
  * file for both Student and Teacher classes.
