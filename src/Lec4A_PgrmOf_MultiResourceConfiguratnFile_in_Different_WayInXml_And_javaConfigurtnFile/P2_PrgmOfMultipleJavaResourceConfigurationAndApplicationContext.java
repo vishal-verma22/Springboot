@@ -1,5 +1,0 @@
-package Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile;
-
-public class P2_PrgmOfMultipleJavaResourceConfigurationAndApplicationContext {
-
-}
