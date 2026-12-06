@@ -7,7 +7,7 @@
     <!-- bean definitions here -->
     
     <!-- Student object -1 -->
-     <bean class="Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn.P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="studObj1">
+     <bean class="Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile.P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="studObj1">
   	
   <property  name="studentId" value="01" ></property>
     <property  name="studentAge" value="23" ></property>
@@ -21,7 +21,7 @@
     
     
     <!-- Student object -2 -->
-     <bean class="Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn.P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="studObj2">
+     <bean class="Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile.P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext" id="studObj2">
   	
   <property  name="studentId" value="02" ></property>
     <property  name="studentAge" value="13" ></property>
