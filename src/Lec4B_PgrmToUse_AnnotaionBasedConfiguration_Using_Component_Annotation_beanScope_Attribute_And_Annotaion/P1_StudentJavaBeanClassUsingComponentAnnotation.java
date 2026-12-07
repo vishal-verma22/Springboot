@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
  	Is class ka purpose Student ki details store karna hai
  * 	aur Spring Container ke through iska Bean create aur manage karwana hai.
  *
- * @Component Annotation:
+ *@Component Annotation:
  	@Component ek class-level annotation hai.
  *	Is annotation ko hum class ke upar lagate hain, jisse Spring Container
  * 	ko pata chalta hai ki is class ko Spring Bean ke roop mein manage karna hai.
@@ -22,7 +22,7 @@ import org.springframework.stereotype.Component;
  * 	Lekin agar hum @Scope("prototype") ka use karte hain,
  * 	toh same class ke multiple Bean instances create kar sakte hain.
  *
- * @Value Annotation:
+ *@Value Annotation:
  *
  * 	@Value ek field-level, method-level aur constructor parameter-level
  * 	annotation hai.
