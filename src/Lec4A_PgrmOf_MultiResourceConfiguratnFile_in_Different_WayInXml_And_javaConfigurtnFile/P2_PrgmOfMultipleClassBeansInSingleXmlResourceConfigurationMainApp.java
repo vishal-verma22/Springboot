@@ -25,6 +25,7 @@ public class P2_PrgmOfMultipleClassBeansInSingleXmlResourceConfigurationMainApp 
 
 		ApplicationContext container = new ClassPathXmlApplicationContext(
 
+				
 				"Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile/P1_StudentXmlResourceConfiguration.xml",
 
 				"Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile/P1_TeacherXmlResourceConfiguration.xml");
