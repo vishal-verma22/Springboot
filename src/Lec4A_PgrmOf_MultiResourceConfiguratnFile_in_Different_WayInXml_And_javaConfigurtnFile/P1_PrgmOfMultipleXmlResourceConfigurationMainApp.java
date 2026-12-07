@@ -20,6 +20,7 @@ import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class P1_PrgmOfMultipleXmlResourceConfigurationMainApp {
+	
 
 	public static void main(String args[]) {
 
@@ -43,10 +44,10 @@ public class P1_PrgmOfMultipleXmlResourceConfigurationMainApp {
 		// configured beans ko manage kar sakta hai.
 
 		ApplicationContext container = new ClassPathXmlApplicationContext(
+				
+				"Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile/P1_StudentXmlResourceConfiguration.xml",
 
-				"Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn/P1_StudentXmlResourceConfiguration.xml",
-
-				"Lec4_PgrmOf_Component_beanScope_multiResourceConfiguratn/P1_TeacherXmlResourceConfiguration.xml");
+				"Lec4A_PgrmOf_MultiResourceConfiguratnFile_in_Different_WayInXml_And_javaConfigurtnFile/P1_TeacherXmlResourceConfiguration.xml");
 
 		// ================================================
 		// Retrieving Student Objects
