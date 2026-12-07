@@ -1,7 +1,7 @@
 package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_beanScope_Attribute_And_Annotaion;
 /*
  * PS:
- *
+ * 
  * Program to demonstrate Java Annotation using @Component annotation
  * instead of using XML configuration file or Java-based configuration class.
  *
