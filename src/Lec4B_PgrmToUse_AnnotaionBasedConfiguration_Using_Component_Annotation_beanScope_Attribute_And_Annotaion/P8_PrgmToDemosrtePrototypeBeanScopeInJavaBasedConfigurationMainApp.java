@@ -1,7 +1,10 @@
 package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_beanScope_Attribute_And_Annotaion;
 /*
- * This program demonstrates Singleton Bean Scope using Java-Based Configuration.
- *
+ * This program demonstrates Prototype Bean Scope using Java-Based Configuration.
+NOTE:
+ * Here, we are using the same Java Bean class that was used
+ * in P5_StudentJavaBeanClass.
+ * 
  *============================================================
  * 1. Meaning of Scope:
  *============================================================
@@ -30,34 +33,29 @@ package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_b
  *    create karta hai.
  *
  *============================================================
- * 2. Meaning of Singleton:
+ * 2. Meaning of Prototype:
  *============================================================
  *
- * Singleton ka meaning hota hai Single Object (Ek hi Object).
- *
- * Ek Spring Container ke andar kisi Bean class ka sirf ek hi
- * object create hota hai, aur jab bhi hum us Bean ko multiple
- * times request karte hain, Spring wahi same object return karta hai.
+ * Prototype ka meaning hota hai har baar ek naya object.
  *
  *============================================================
- * 3. Singleton Scope using Java-Based Configuration:
+ * 3. Prototype Scope using Java-Based Configuration:
  *============================================================
  *
- * In Singleton Scope:
- * Spring Container creates only one object of a Bean per container.
- *
- * Whenever we request the same Bean multiple times using getBean(),
- * Spring returns the same object reference instead of creating
- * a new object every time.
+ * In Prototype Scope:
+ * Spring Container creates a new object every time we request
+ * the same Bean using getBean().
  *
  * Here, we are requesting the same Bean three times:
  * std1, std2 and std3.
  *
- * By printing their object references, we can observe that
- * all three references point to the same object.
+ * Spring creates three different objects for these three requests.
  *
- * Hence, Singleton Scope creates one object and shares the
- * same object whenever it is requested from the container.
+ * By printing their object references, we can observe that
+ * all three references point to different objects.
+ *
+ * Hence, Prototype Scope creates a new object every time
+ * the Bean is requested from the container.
  *
  *============================================================
  */
@@ -69,7 +67,7 @@ public class P8_PrgmToDemosrtePrototypeBeanScopeInJavaBasedConfigurationMainApp 
 
 	public static void main(String[] args) {
 
-		ApplicationContext container = new AnnotationConfigApplicationContext(P7_SingletonBeanScopeInJavaBasedConfiguration.class);
+		ApplicationContext container = new AnnotationConfigApplicationContext(P8_PrototypeBeanScopeInJavaBasedConfiguration.class);
 		P5_StudentJavaBeanClass std1 = (P5_StudentJavaBeanClass) container.getBean("studObj1");
 		std1.display();
 		P5_StudentJavaBeanClass std2 = (P5_StudentJavaBeanClass) container.getBean("studObj1");
