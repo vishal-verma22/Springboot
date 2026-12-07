@@ -47,6 +47,39 @@ package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_b
 //Here, we are creating the AnnotationConfigApplicationContext
 //without passing any package name or class name to its constructor.
 
+
+/*
+ * Note:
+ * 	@Component annotation mein agar hum koi custom Bean name specify
+ * 	nahi karte hain, toh Spring by default class name ko Bean name
+ * 	ke roop mein use karta hai.
+ *
+ * 	Default Bean name class ke first letter ko lowercase karke
+ * 	generate hota hai.
+ *
+ * Example:
+ *
+ * 	@Component
+ * 	public class StudentJavaBeanClass {
+ * 	}
+ *
+ * 	Is case mein default Bean name hoga:
+ * 	studentJavaBeanClass
+ *
+ * 	Lekin agar hum @Component annotation ke andar custom Bean name
+ * 	specify karte hain, toh Spring wahi name Bean name ke roop mein
+ * 	use karta hai.
+ *
+ * 	Example:
+ *
+ * 	@Component("studentBean")
+ * 	public class StudentJavaBeanClass {}
+ *
+ * 	Is case mein Bean name hoga:
+ * 	studentBean
+ *
+ */
+
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 public class P1_PrgrmToDemsteJavaAnnotaionUsingComponentAnnotaionForBeanCreationWithoutPassingPackageNameInConstructorMainApp {
