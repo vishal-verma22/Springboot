@@ -49,7 +49,7 @@ package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_b
 
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-public class P1_PrgrmToDemsteJavaAnnotaionUsingComponentAnnotaionForBeanCreationMainApp {
+public class P1_PrgrmToDemsteJavaAnnotaionUsingComponentAnnotaionForBeanCreationWithoutPassingPackageNameInConstructorMainApp {
 
 	public static void main(String args[]) {
 
