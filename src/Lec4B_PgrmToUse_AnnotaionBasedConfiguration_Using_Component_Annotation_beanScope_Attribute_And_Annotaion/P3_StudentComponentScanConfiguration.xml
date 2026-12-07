@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:context="http://www.springframework.org/schema/context" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd"> 
+        
+   <!--
+    Yeh ek XML Configuration File hai.
+
+    Is file ka use specified package ke andar
+    @Component annotation wali classes ko scan karne ke liye
+    kiya jata hai.
+
+    context:component-scan:
+        Is tag ke through hum Spring ko batate hain ki
+        kis package ko scan karna hai.
+
+    base-package:
+        Is attribute mein hum package ka naam specify karte hain.
+
+    Spring specified package ko scan karta hai aur @Component
+    annotation wali classes ko detect karke unke Beans
+    automatically create aur register karta hai.
+
+    Isliye hume har class ke liye separately <bean> tag
+    define karne ki zarurat nahi hoti.
+-->
+   
+        <context:component-scan base-package="Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_beanScope_Attribute_And_Annotaion" ></context:component-scan>
+
+</beans>
