@@ -64,7 +64,6 @@ package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_b
 
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class P7_PrgmToDemosrteSingletonBeanScopeInJavaBasedConfigurationMainApp {
 
