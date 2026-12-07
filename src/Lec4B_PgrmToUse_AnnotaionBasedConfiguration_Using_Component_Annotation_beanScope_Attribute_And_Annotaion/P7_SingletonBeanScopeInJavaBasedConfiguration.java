@@ -28,10 +28,10 @@ import org.springframework.context.annotation.Scope;
 
 
 @Configuration
-@Scope("singleton")  // by-default its singleton whether we write or not
 public class P7_SingletonBeanScopeInJavaBasedConfiguration {
 
 	@Bean("studObj1")
+	@Scope("singleton")  // by-default its singleton whether we write or not
 	public P5_StudentJavaBeanClass createStdObject() {
 
         // Object creation and initialization
