@@ -24,6 +24,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class P3_PrgmOfMultipleJavaBasedResourceConfigurationMainApp {
 
 	public static void main(String[] args) {
+		
 
 		ApplicationContext container=new AnnotationConfigApplicationContext(P3_StudentJavaBasedConfiguration.class,P3_TeacherJavaBasedConfiguration.class);
 		P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext stud1=(P1_StudntPrgmOfMultipleXmlResourceConfigurationAndApplicationContext)container.getBean("createStudObj1");
