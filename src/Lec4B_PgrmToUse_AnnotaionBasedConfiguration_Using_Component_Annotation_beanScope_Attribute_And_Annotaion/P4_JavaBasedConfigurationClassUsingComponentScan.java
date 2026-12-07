@@ -33,6 +33,9 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
+// All the three way are valid  any one can we used
+//@ComponentScan({"com.student", "com.teacher"})
+//@ComponentScan(basePackages = {"com.student", "com.teacher"})--> recommended if having more package
 @ComponentScan("Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_beanScope_Attribute_And_Annotaion")
 public class P4_JavaBasedConfigurationClassUsingComponentScan {
 
