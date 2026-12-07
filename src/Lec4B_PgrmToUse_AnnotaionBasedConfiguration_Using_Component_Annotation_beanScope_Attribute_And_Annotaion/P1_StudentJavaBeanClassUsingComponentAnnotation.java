@@ -3,7 +3,7 @@ package Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_b
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 /*
- * Java Bean Class:
+ *This is Java Bean Class:
  	Is class ka purpose Student ki details store karna hai
  * 	aur Spring Container ke through iska Bean create aur manage karwana hai.
  *
@@ -46,7 +46,7 @@ import org.springframework.stereotype.Component;
  *
  * Isi tarah humne Student ke Name, Age, Branch aur College ke liye
  * bhi @Value annotation ka use kiya hai.
- *
+ 
  */
 
 @Component 
