@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- Agar hum scope attribute specify nahi bhi karte, tab bhi Bean ka scope 
+		Singleton hi hota hai. Yahan scope="singleton" explicitly specify kiya hai. -->
+
+
+	<bean
+
+		class="Lec4B_PgrmToUse_AnnotaionBasedConfiguration_Using_Component_Annotation_beanScope_Attribute_And_Annotaion.P5_StudentJavaBeanClass"
+		id="studObj1" scope="singleton">
+		<property name="name" value="mansi"></property>
+		<property name="id" value="01"></property>
+		<property name="branch" value="computer"></property>
+		<property name="div" value="A"></property>
+
+
+	</bean>
+</beans>
