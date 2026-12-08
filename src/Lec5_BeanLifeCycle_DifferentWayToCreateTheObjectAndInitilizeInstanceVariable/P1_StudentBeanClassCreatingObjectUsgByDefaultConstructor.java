@@ -24,7 +24,7 @@ public class P1_StudentBeanClassCreatingObjectUsgByDefaultConstructor {
      */
 
     
-    // Setter Methods - Used to initialize instance variables
+    // Setter Methods 
 
     public void setId(int id) {
         this.id = id;
