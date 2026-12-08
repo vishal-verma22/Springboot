@@ -2,7 +2,7 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
 /*
  * PS:
  * Program to demonstrate Bean Object Creation using
- * No-Argument Constructor with Spring IoC Container.
+ * No-Argument Constructor in xml based configuration with Spring IoC Container.
  *
  * ============================================================
  * BEAN LIFE CYCLE:

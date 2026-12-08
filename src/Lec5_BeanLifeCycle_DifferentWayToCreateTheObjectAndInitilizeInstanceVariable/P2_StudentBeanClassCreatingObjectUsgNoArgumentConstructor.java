@@ -20,7 +20,7 @@ public class P2_StudentBeanClassCreatingObjectUsgNoArgumentConstructor {
 
 	P2_StudentBeanClassCreatingObjectUsgNoArgumentConstructor() {
 
-		System.out.println("No-Argument Constructor invoked");
+		System.out.println("No-Argument Constructor invoked in xml based configuration");
 
 	}
 
