@@ -10,17 +10,18 @@ public class P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfIns
     String state;
     int mobileNo;
 
-
     /*
      * Parameterized Constructor
      *
      * -> Constructor accepts parameters.
      * -> It initializes the id variable with the given value.
+     * -> Instance Factory Method calls this constructor.
      */
+
 
     P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML(int id) {
 
-        System.out.println("Parameterized Constructor invoked");
+        System.out.println("Parameterized Constructor invoked using instance factory method in xml based confg");
 
         this.id = id;
     }
@@ -61,20 +62,6 @@ public class P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfIns
     }
 
 
-    /*
-     * Static Factory Method
-     *
-     * -> It is a static method that creates and returns an object.
-     * -> It calls the Parameterized Constructor.
-     * -> Spring Container calls this method using XML configuration.
-     */
-
-    public static P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML stdnoOjectCreatn() {
-
-        P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML obj =
-                new P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML(10);
-
-        return obj;
-    }
+  
 
 }

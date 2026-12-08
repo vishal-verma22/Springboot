@@ -6,20 +6,30 @@
        http://www.springframework.org/schema/beans
        http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-    <!--
-         Bean Creation using Static Factory Method in xml
+  <!--
+    Bean Creation using Instance Factory Method in XML
 
-         class         = Student Bean class
-         id            = Bean ID
-         factory-method = Static Factory Method name
+    First Bean:
+    class = Factory Class name
+    id    = Factory Bean ID
 
-         Spring Container calls stdnoOjectCreatn()
-         to get the Student Bean object.
-    -->
+    Second Bean:
+    class         = Student Bean Class
+    id            = Student Bean ID
+    factory-bean  = Factory Bean ID
+    factory-method = Instance Factory Method name
 
-    <bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod"
-          id="studObj"
-          factory-method="stdnoOjectCreatn">
+    Spring Container first creates the Factory Class object as its non static method so we need object to call them.
+
+    Then it calls stdObjectCreatn() using the Factory Bean.
+
+    The method creates and returns the Student Bean object.
+-->
+
+<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P4_InstanceFactoryMethodCallingClass" id="instance_Factory_method"></bean>
+    <bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML"
+          id="studObj" factory-bean="instance_Factory_method"
+          factory-method="stdObjectCreatn">
 
     </bean>
 

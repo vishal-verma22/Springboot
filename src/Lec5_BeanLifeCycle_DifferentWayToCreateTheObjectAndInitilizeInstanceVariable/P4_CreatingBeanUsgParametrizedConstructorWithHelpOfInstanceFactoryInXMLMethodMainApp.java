@@ -1,43 +1,37 @@
 
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
-
 /*
  * PS:
  * Program to demonstrate Bean Object Creation using
- * Parameterized Constructor with Static Factory Method.
+ * Parameterized Constructor with Instance Factory Method.
  *
  * In this program, we are using XML-based configuration.
  *
- * To create an object using a Parameterized Constructor,
- * we can use Constructor Injection or Factory Methods.
+ * An Instance Factory Method is a non-static method.
+ * So, we need an object of the Factory Class to call this method.
  *
- * In this program, we are using a Static Factory Method
- * because it contains the object creation logic.
+ * Spring Container first creates the Factory Class object.
+ * Then it calls the Instance Factory Method using that object.
  *
- * The Static Factory Method internally calls the Parameterized
- * Constructor, creates the object and returns it to Spring Container.
+ * The Instance Factory Method internally calls the Parameterized
+ * Constructor, creates the Student object and returns it to Spring Container.
  *
- * We can also create a Bean using a Parameterized Constructor
- * directly with Java-based Configuration using the @Bean annotation.
- 
  * ============================================================
  * 1. LOADING BEAN DEFINITIONS:
  * ============================================================
  *
  * -> Spring Container reads the XML configuration file.
- * -> It reads the Bean ID, Class Name and Factory Method.
+ * -> It reads the Factory Class, Factory Bean ID and Factory Method.
  *
  * ============================================================
  * 2. BEAN INSTANTIATION:
  * ============================================================
  *
- * -> Spring Container calls the Static Factory Method
- *    to create the Bean object.
- *
- * -> Static Factory Method creates an object by calling
- *    the Parameterized Constructor.
- *
- * -> In this program, the constructor receives value 10.
+ * -> Spring first creates the Factory Class object.
+ * -> Then it calls the Instance Factory Method.
+ * -> The Factory Method calls the Parameterized Constructor.
+ * -> In this program, the constructor receives value 20.
+ * -> The created Student object is returned to Spring Container.
  *
  * ============================================================
  */
@@ -58,7 +52,7 @@ public class P4_CreatingBeanUsgParametrizedConstructorWithHelpOfInstanceFactoryI
 
         ApplicationContext container =
                 new ClassPathXmlApplicationContext(
-                "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P3_StudentXmlBasedApplicationConfiguration.xml");
+                "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P4_StudentXmlBasedApplicationConfiguration.xml");
 
 
         /*
@@ -69,8 +63,8 @@ public class P4_CreatingBeanUsgParametrizedConstructorWithHelpOfInstanceFactoryI
          */
 
         // Retrieving Student Bean from Spring Container
-        P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethodInXML stud =
-                (P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethodInXML)
+        P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML stud =
+                (P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML)
                 container.getBean("studObj");
 
 
