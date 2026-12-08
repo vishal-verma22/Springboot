@@ -1,7 +1,7 @@
 
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
 
-public class P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod {
+public class P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML {
 
     // Instance Variables
     int id;
@@ -18,7 +18,7 @@ public class P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfSta
      * -> It initializes the id variable with the given value.
      */
 
-    P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod(int id) {
+    P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML(int id) {
 
         System.out.println("Parameterized Constructor invoked");
 
@@ -69,10 +69,10 @@ public class P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfSta
      * -> Spring Container calls this method using XML configuration.
      */
 
-    public static P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod stdnoOjectCreatn() {
+    public static P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML stdnoOjectCreatn() {
 
-        P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod obj =
-                new P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod(10);
+        P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML obj =
+                new P4_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfInstanceFactoryMethodInXML(10);
 
         return obj;
     }

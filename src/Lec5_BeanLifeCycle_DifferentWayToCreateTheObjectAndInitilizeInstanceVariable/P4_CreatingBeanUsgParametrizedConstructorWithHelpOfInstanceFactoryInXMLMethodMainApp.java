@@ -45,7 +45,7 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
-public class P3_CreatingBeanUsgParametrizedConstructorWithHelpOfStaticFactoryMethodMainApp {
+public class P4_CreatingBeanUsgParametrizedConstructorWithHelpOfInstanceFactoryInXMLMethodMainApp {
 
     public static void main(String args[]) {
 
@@ -69,8 +69,8 @@ public class P3_CreatingBeanUsgParametrizedConstructorWithHelpOfStaticFactoryMet
          */
 
         // Retrieving Student Bean from Spring Container
-        P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod stud =
-                (P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod)
+        P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethodInXML stud =
+                (P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethodInXML)
                 container.getBean("studObj");
 
 
