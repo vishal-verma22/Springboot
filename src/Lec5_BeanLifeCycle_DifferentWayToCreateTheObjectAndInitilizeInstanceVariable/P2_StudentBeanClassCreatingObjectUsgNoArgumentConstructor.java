@@ -3,58 +3,56 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
 
 public class P2_StudentBeanClassCreatingObjectUsgNoArgumentConstructor {
 
-    // Instance Variables
-    int id;
-    String name;
-    String gender;
-    String state;
-    int mobileNo;
+	// Instance Variables
+	int id;
+	String name;
+	String gender;
+	String state;
+	int mobileNo;
 
-    /*
-     * Default Constructor created by java
-       P1_StudentBeanClassCreatingObjectWithByDefaultConstructor(){
-     
-        }
-     
-     * Agar hum class me koi constructor define nahi karte,
-     * toh Java automatically default constructor provide karta hai.
-     *
-     * Spring Container object create karte time
-     * is default constructor ko invoke karta hai.
-     */
+	/*
+	 * No-Argument Constructor
+	 *
+	 * -> Constructor does not accept any parameters. -> We have created this
+	 * constructor manually. -> Spring Container invokes this constructor to create
+	 * the Student Bean object.
+	 */
 
-    
-    // Setter Methods - Used to initialize instance variables
+	P2_StudentBeanClassCreatingObjectUsgNoArgumentConstructor() {
 
-    public void setId(int id) {
-        this.id = id;
-    }
+		System.out.println("No-Argument Constructor invoked");
 
-    public void setName(String name) {
-        this.name = name;
-    }
+	}
 
-    public void setGender(String gender) {
-        this.gender = gender;
-    }
+	// Setter Methods - Used to initialize instance variables
 
-    public void setState(String state) {
-        this.state = state;
-    }
+	public void setId(int id) {
+		this.id = id;
+	}
 
-    public void setMobileNo(int mobileNo) {
-        this.mobileNo = mobileNo;
-    }
+	public void setName(String name) {
+		this.name = name;
+	}
 
-    // Display Method
-    public void display() {
+	public void setGender(String gender) {
+		this.gender = gender;
+	}
 
-        System.out.println("Default Constructor invoked");
+	public void setState(String state) {
+		this.state = state;
+	}
 
-        System.out.println("Id: " + id);
-        System.out.println("Name: " + name);
-        System.out.println("Gender: " + gender);
-        System.out.println("State: " + state);
-        System.out.println("Mobile No: " + mobileNo);
-    }
+	public void setMobileNo(int mobileNo) {
+		this.mobileNo = mobileNo;
+	}
+
+	// Display Method
+	public void display() {
+
+		System.out.println("Id: " + id);
+		System.out.println("Name: " + name);
+		System.out.println("Gender: " + gender);
+		System.out.println("State: " + state);
+		System.out.println("Mobile No: " + mobileNo);
+	}
 }
