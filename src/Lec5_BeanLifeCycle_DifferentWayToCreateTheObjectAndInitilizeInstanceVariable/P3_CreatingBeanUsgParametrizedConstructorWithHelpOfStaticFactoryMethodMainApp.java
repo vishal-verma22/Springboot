@@ -1,48 +1,43 @@
+
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
+
 /*
  * PS:
  * Program to demonstrate Bean Object Creation using
- * No-Argument Constructor with Spring IoC Container.
+ * Parameterized Constructor with Static Factory Method.
  *
- * ============================================================
- * BEAN LIFE CYCLE:
+ * In this program, we are using XML-based configuration.
  *
- * 1. Loading Bean Definitions
- * 2. Bean Instantiation
- * 3. Bean Initialization
- * 4. Bean Usage
- * 5. Bean Destruction
+ * To create an object using a Parameterized Constructor,
+ * we can use Constructor Injection or Factory Methods.
  *
+ * In this program, we are using a Static Factory Method
+ * because it contains the object creation logic.
  *
+ * The Static Factory Method internally calls the Parameterized
+ * Constructor, creates the object and returns it to Spring Container.
+ *
+ * We can also create a Bean using a Parameterized Constructor
+ * directly with Java-based Configuration using the @Bean annotation.
+ 
  * ============================================================
  * 1. LOADING BEAN DEFINITIONS:
  * ============================================================
  *
  * -> Spring Container reads the XML configuration file.
- *
- * -> It reads Bean ID, Class Name and property values.
- *
- * -> It understands how to create and configure Bean objects.
- *
+ * -> It reads the Bean ID, Class Name and Factory Method.
  *
  * ============================================================
  * 2. BEAN INSTANTIATION:
  * ============================================================
  *
- * -> In this phase, Spring Container creates the Bean object.
+ * -> Spring Container calls the Static Factory Method
+ *    to create the Bean object.
  *
- * -> Different ways to create Bean objects:
+ * -> Static Factory Method creates an object by calling
+ *    the Parameterized Constructor.
  *
- *    a. Default Constructor OR No-Argument Constructor
- *    b. Parameterized Constructor (can we created with help of static or instance factory method)
- *    c. Static Factory Method
- *    d. Instance Factory Method
- *
- * -> In this program, Spring Container invokes the
- *    No-Argument Constructor defined by the programmer.
- *
- * -> After creating the object, Spring Container calls
- *    Setter Methods to set the instance variable values.
+ * -> In this program, the constructor receives value 10.
  *
  * ============================================================
  */
@@ -58,33 +53,31 @@ public class P3_CreatingBeanUsgParametrizedConstructorWithHelpOfStaticFactoryMet
          * 1. LOADING BEAN DEFINITIONS
          *
          * -> Loads and reads the XML configuration file.
-         * -> Reads the Bean Definitions from the XML file.
+         * -> Reads Bean Definitions from the XML file.
          */
 
         ApplicationContext container =
                 new ClassPathXmlApplicationContext(
-                "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P2_StudentXmlBasedApplicationConfiguration.xml");
+                "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P3_StudentXmlBasedApplicationConfiguration.xml");
 
 
         /*
          * 2. BEAN INSTANTIATION
          *
-         * -> Spring Container invokes the No-Argument
-         *    Constructor and creates the Student Bean object.
-         *
-         * -> Setter Methods are called to set instance values.
+         * -> Spring calls the Static Factory Method.
+         * -> Factory Method creates and returns the Bean object.
          */
 
         // Retrieving Student Bean from Spring Container
-        P2_StudentBeanClassCreatingObjectUsgNoArgumentConstructor stud =
-                (P2_StudentBeanClassCreatingObjectUsgNoArgumentConstructor)
+        P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod stud =
+                (P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethod)
                 container.getBean("studObj");
 
 
         /*
          * 4. BEAN USAGE
          *
-         * -> Using the Bean by calling its display() method.
+         * -> Calling display() method to use the Bean.
          */
 
         stud.display();
