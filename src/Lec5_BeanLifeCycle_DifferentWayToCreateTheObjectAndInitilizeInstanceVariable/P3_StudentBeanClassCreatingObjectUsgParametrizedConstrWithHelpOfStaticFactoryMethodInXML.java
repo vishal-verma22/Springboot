@@ -20,7 +20,7 @@ public class P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfSta
 
     P3_StudentBeanClassCreatingObjectUsgParametrizedConstrWithHelpOfStaticFactoryMethodInXML(int id) {
 
-        System.out.println("Parameterized Constructor invoked");
+        System.out.println("Parameterized Constructor invoked using Static factory method in xml based confg");
 
         this.id = id;
     }
