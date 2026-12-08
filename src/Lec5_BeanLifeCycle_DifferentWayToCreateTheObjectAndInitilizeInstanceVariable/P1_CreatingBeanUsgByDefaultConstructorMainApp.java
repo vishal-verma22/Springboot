@@ -59,7 +59,7 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
-public class P1_CreatingBeanWithByDefaultConstructorMainApp {
+public class P1_CreatingBeanUsgByDefaultConstructorMainApp {
 
     public static void main(String args[]) {
 
@@ -103,8 +103,8 @@ public class P1_CreatingBeanWithByDefaultConstructorMainApp {
          */
 
         // Retrieving Student Bean from Spring Container
-        P1_StudentBeanClassCreatingObjectWithByDefaultConstructor stud =
-                (P1_StudentBeanClassCreatingObjectWithByDefaultConstructor)
+        P1_StudentBeanClassCreatingObjectUsgByDefaultConstructor stud =
+                (P1_StudentBeanClassCreatingObjectUsgByDefaultConstructor)
                 container.getBean("studObj");
 
 

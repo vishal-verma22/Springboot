@@ -1,7 +1,7 @@
 
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
 
-public class P1_StudentBeanClassCreatingObjectWithByDefaultConstructor {
+public class P1_StudentBeanClassCreatingObjectUsgByDefaultConstructor {
 
     // Instance Variables
     int id;
