@@ -1,6 +1,14 @@
 
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
+/*
+ * Student Bean Class
+ *
+ * -> Contains instance variables to store Student details.
+ * -> Setter Methods are used to assign values to instance variables.
+ * -> Spring Container calls these Setter Methods using XML Property Tags.
+ */
 
+// Instance Variables
 public class P5_StudentBeanClass {
 
     // Instance Variables
@@ -11,7 +19,13 @@ public class P5_StudentBeanClass {
     int mobileNo;
 
     
-    // Setter Methods 
+    /*
+     * Setter Methods
+     *
+     * -> Used to set values to instance variables.
+     * -> Spring Container internally calls these methods
+     *    according to the Property Tags defined in XML.
+     */
 
     public void setId(int id) {
         this.id = id;

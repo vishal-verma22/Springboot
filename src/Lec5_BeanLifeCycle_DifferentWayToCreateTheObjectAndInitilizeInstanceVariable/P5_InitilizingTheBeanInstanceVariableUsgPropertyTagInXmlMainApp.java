@@ -14,6 +14,28 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
  *
  * In this way, Spring assigns values to the instance variables
  * after creating the Bean object.
+ * 
+ ===================================================================
+ * -> Different ways to  initialized Bean objects instance variable ?
+ *
+ *    a. Using Property Tags:
+ *       -> XML file mein Property Tags ka use karke
+ *          instance variables ko values assign kar sakte hain.
+ *
+ *    b. Using Explicit Initialization Methods:
+ *
+ *       i. Using Custom init() Method:
+ *          -> Programmer khud init() method create karta hai.
+ *          -> Spring XML ke init-method se is method ko call karta hai.
+ *
+ *       ii. Using afterPropertiesSet() Method:
+ *           -> Ye InitializingBean interface ka method hai.
+ *           -> Spring automatically is method ko call karta hai.
+ *
+ *       iii. Using @PostConstruct Annotation:
+ *            -> Is annotation ko method ke upar lagate hain.
+ *            -> Spring Bean initialization ke time is method ko call karta hai.
+ *            -> Spring 5.3.x mein javax.annotation-api JAR required hai.
  *
  * ============================================================
  * 1. LOADING BEAN DEFINITIONS:
