@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+ <!--
+    
+     Initialization bean instance variable  using Custom init() Method.
+
+    class      = Student Bean Class
+    name       = Bean Name
+    init-method = Custom Initialization Method Name
+
+    Property Tags:
+    -> Spring first calls Setter Methods to assign property values.
+
+    Custom init() Method:
+    -> After Property Population, Spring calls the configured
+       Custom Initialization Method.
+    -> This method can perform additional initialization.
+    -> It can also update the existing instance variable values.
+
+    In this program:
+    init-method="initilizingStudnObjInstanceVrb"
+-->
+
+<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P6_StudentBeanClassAndCreatedCustomInitMethod" name="studObj" init-method="initilizingStudnObjInstanceVrb">
+
+
+</bean>
+
+</beans>
+
