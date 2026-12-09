@@ -97,18 +97,7 @@ public class P9_DestoryingTheBeanUsgCustomDestoryMethodInXmlMainApp {
 		 * method call karke Student details display karte hain.
 		 */
 
-		P9_StudentBeanClassAndCreatedCustomDestoryMethod std = (P9_StudentBeanClassAndCreatedCustomDestoryMethod) container
-				.getBean("studObj");
-
-		std.display();
-
-		/*
-		 * 6. BEAN DESTRUCTION
-		 *
-		 * -> close() method Spring Container ko close karta hai. -> Container close
-		 * hone par Spring automatically configured Custom destroy() Method call karta
-		 * hai. -> Is method mein cleanup logic execute hota hai.
-		 */
+		
 
 		P9_StudentBeanClassAndCreatedCustomDestoryMethod std = (P9_StudentBeanClassAndCreatedCustomDestoryMethod) container
 				.getBean("studObj");
