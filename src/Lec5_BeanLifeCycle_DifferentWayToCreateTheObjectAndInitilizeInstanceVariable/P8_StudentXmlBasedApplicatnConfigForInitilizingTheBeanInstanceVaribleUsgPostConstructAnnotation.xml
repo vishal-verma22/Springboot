@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Bean Initialization using @PostConstruct Annotation.
+
+    class = Student Bean Class
+    name  = Bean Name
+
+    @PostConstruct Annotation:
+
+    -> Student Bean class ke initialization method par
+       @PostConstruct annotation use kiya gaya hai.
+
+    -> Spring automatically is method ko call karta hai
+       after Property Population.
+
+    -> No need to configure init-method in XML.
+
+    -> context:annotation-config registers the required
+       annotation processing support.
+-->
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:context="http://www.springframework.org/schema/context" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd"> <!-- bean definitions here -->
+<context:annotation-config></context:annotation-config>
+
+
+<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P8_StudentBeanClassAndCreatedPostConstructAnnotation" name="studObj" >
+</bean>
+</beans>
+
+
+
+
