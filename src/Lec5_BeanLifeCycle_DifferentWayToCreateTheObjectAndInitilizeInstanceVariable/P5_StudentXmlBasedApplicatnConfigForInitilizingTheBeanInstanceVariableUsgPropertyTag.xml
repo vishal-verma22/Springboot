@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+  <!--
+    Bean Creation using Instance Factory Method in XML
+
+    First Bean:
+    class = Factory Class name
+    id    = Factory Bean ID
+
+    Second Bean:
+    class         = Student Bean Class
+    id            = Student Bean ID
+    factory-bean  = Factory Bean ID
+    factory-method = Instance Factory Method name
+
+    Spring Container first creates the Factory Class object as its non static method so we need object to call them.
+
+    Then it calls stdObjectCreatn() using the Factory Bean.
+
+    The method creates and returns the Student Bean object.
+-->
+<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P5_StudentBeanClass" name="studObj">
+<property name="id" value="012"></property>
+
+<property name="name" value="santoshi"></property>
+<property name="gender" value="Female"></property>
+<property name="state" value="Maharashtra"></property>
+<property name="mobileNo" value= "856974569"></property>
+
+
+</bean>
+
+</beans>
+
