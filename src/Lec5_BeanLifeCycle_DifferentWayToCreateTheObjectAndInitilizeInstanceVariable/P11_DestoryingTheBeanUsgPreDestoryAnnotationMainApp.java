@@ -1,76 +1,21 @@
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
 /*
  * PS:
- * Program to demonstrate Bean Instance Variable Initialization
- * using @PostConstruct Annotation.
+ * Program to demonstrate Bean Initialization using @PostConstruct
+ * and Bean Destruction using @PreDestroy Annotation.
  *
- * In this program, we are using the @PostConstruct annotation
- * to initialize the Bean's instance variables.
+ * In this program, we are using @PostConstruct and @PreDestroy
+ * annotations to manage Bean Lifecycle.
  *
- * This annotation is used on a method which is automatically
- * called by Spring Container after Bean Object Creation
- * and Property Population.
+ * -> @PostConstruct method automatically executes after Property Population.
+ * -> @PreDestroy method automatically executes before Singleton Bean destruction.
  *
- * We use this method to initialize the Bean's instance variables.
- *
- * NOTE:
- * Programmer ko khud method call karne ki zaroorat nahi hoti.
- * Spring Container automatically @PostConstruct annotated
- * method ko call karta hai.
- *
- * ============================================================
- * IMPORTANT: @PostConstruct Annotation
- * ============================================================
- *
- * -> @PostConstruct annotation ka use Bean Initialization ke liye hota hai.
- *
- * -> Is annotation ko initialization method ke upar lagate hain.
- *
- * -> Spring automatically is annotation wale method ko call karta hai.
- *
- * -> Method ka name hum apni choice ke according rakh sakte hain.
- *
- * -> Ye method Property Population complete hone ke baad execute hota hai.
- *
- * -> Spring 5.3.x mein @PostConstruct use karne ke liye
- *    javax.annotation-api JAR required hai.
- *
- * ============================================================
- * Execution Flow:
- *
- * Object Creation → Setter Methods (if configured)
- * → @PostConstruct Method → Bean Usage
- *
- * ============================================================
- 
- ============================================================
- * Different ways to initialize Bean objects:
- * ============================================================
- *
- * a. Using Property Tags:
- *    -> XML Property Tags se instance variables ko values assign kar sakte hain.
- *
- * b. Using Explicit Initialization Methods:
- *
- *    i. Custom init() Method:
- *       -> Programmer khud initialization method create karta hai.
- *       -> Spring XML ke init-method se is method ko call karta hai.
- *
- *    ii. afterPropertiesSet() Method:
- *        -> Ye InitializingBean interface ka method hai.
- *        -> Spring automatically is method ko call karta hai.
- *
- *    iii. @PostConstruct Annotation:
- *         -> Is annotation ko initialization method ke upar lagate hain.
- *         -> Spring Bean initialization ke time is method ko call karta hai.
- *         -> Spring 5.3.x mein javax.annotation-api JAR required hai.
- 
  * ============================================================
  * 1. LOADING BEAN DEFINITIONS:
  * ============================================================
  *
  * -> Spring Container XML configuration file read karta hai.
- * -> Bean Class, Bean ID, Property Tags aur init-method ko read karta hai.
+ * -> Bean Class, Bean Name aur annotation configuration details read karta hai.
  *
  * ============================================================
  * 2. BEAN INSTANTIATION:
@@ -82,65 +27,94 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
  * 3. PROPERTY POPULATION:
  * ============================================================
  *
- *-> Agar XML mein Property Tags configured hain,
- *   toh Spring corresponding Setter Methods call karta hai.
- *-> Instance variables mein given values assign karta hai.
+ * -> Agar XML mein Property Tags configured hain,
+ *    toh Spring corresponding Setter Methods call karta hai.
  *
  * ============================================================
  * 4. BEAN INITIALIZATION:
  * ============================================================
-
- * -> Spring automatically calls the method annotated with @PostConstruct.
- * -> This method executes after Property Population is completed.
- 
+ *
+ * -> Spring automatically @PostConstruct annotated method call karta hai.
+ * -> Ye method Property Population complete hone ke baad execute hota hai.
+ *
  * ============================================================
- */ 
-import org.springframework.context.ApplicationContext;
+ * 5. BEAN USAGE:
+ * ============================================================
+ *
+ * -> getBean() method ki help se Bean retrieve karte hain.
+ * -> display() method call karke Student details display karte hain.
+ *
+ * ============================================================
+ * 6. BEAN DESTRUCTION:
+ * ============================================================
+ *
+ * -> container.close() se Spring Container close hota hai.
+ * -> Spring automatically @PreDestroy annotated method call karta hai.
+ * -> Is method mein cleanup logic execute hota hai.
+ *
+ * ============================================================
+ * Execution Flow:
+ *
+ * Object Creation → Property Population (if configured)
+ * → @PostConstruct → Bean Usage
+ * → Container Close → @PreDestroy
+ *
+ * ============================================================
+ */
+
+import org.springframework.context.support.AbstractApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class P11_DestoryingTheBeanUsgPreDestoryAnnotationMainApp {
 	public static void main(String[] args) {
 
-	    /*
-	     * 1. LOADING BEAN DEFINITIONS
-	     *
-	     * -> Loads and reads the XML configuration file.
-	     * -> Reads Bean Definition and initialization method details.
-	     */
+		/*
+		 * 1. LOADING BEAN DEFINITIONS
+		 *
+		 * -> Loads and reads the XML configuration file. -> Reads Bean Definition and
+		 * initialization method details.
+		 */
 
-	    ApplicationContext container =
-	            new ClassPathXmlApplicationContext(
-	            "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P8_StudentXmlBasedApplicatnConfigForInitilizingTheBeanInstanceVaribleUsgPostConstructAnnotation.xml");
+		AbstractApplicationContext container = new ClassPathXmlApplicationContext(
+				"Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P11_StudentXmlBasedApplicatnConfigForDestoryingTheBeanUsgDestoryMethod.xml");
+		/*
+		 * 2. BEAN INSTANTIATION
+		 *
+		 * -> Spring Student Bean object create karta hai. -> Default Constructor invoke
+		 * hota hai.
+		 *
+		 * 3. PROPERTY POPULATION
+		 *
+		 * -> Agar XML mein Property Tags configured hain, toh Spring corresponding
+		 * Setter Methods call karta hai.
+		 *
+		 * 4. BEAN INITIALIZATION
+		 *
+		 * -> Spring automatically @PostConstruct annotated method call karta hai.
+		 */
+		
+		/*
+		 * 5. BEAN USAGE
+		 *
+		 * -> Retrieving Student Bean from Spring Container. -> Calling display() method
+		 * to display Student details.
+		 */
 
+		P11_StudentBeanClassAndCreatedPreDestoryAnnotation std = (P11_StudentBeanClassAndCreatedPreDestoryAnnotation) container
+				.getBean("studObj");
 
-	    /*
-	     * 2. BEAN INSTANTIATION
-	     *
-	     * -> Spring creates the Student Bean object.
-	     * -> Default Constructor is invoked.
-	     *
-	     * 3. PROPERTY POPULATION
-	     *
-	     * -> Spring calls Setter Methods using XML Property Tags.
-	     *
-	     * 4. BEAN INITIALIZATION
-	     *
-	     * -> Spring automatically calls the configured Custom init() Method.
-	     */
+		std.display();
+		/*
+		 * 6. BEAN DESTRUCTION
+		 *
+		 * -> close() method Spring Container ko close karta hai. -> Container close
+		 * hone par Spring automatically
+		 * 
+		 * @PreDestroy annotated method call karta hai. -> Is method mein cleanup logic
+		 * execute hota hai.
+		 */
 
-
-	    /*
-	     * 5. BEAN USAGE
-	     *
-	     * -> Retrieving Student Bean from Spring Container.
-	     * -> Calling display() method to display Student details.
-	     */
-
-	    P8_StudentBeanClassAndCreatedPostConstructAnnotation std =
-	            (P8_StudentBeanClassAndCreatedPostConstructAnnotation)
-	            container.getBean("studObj");
-
-	    std.display();
+		container.close();
 	}
 
 }
