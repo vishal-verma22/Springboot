@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+  <!--
+
+    Bean Creation and Initialization using Custom init() Method
+    and Bean Destruction using Custom destroy() Method.
+
+    class:
+    -> Student Bean Class ka fully qualified class name.
+
+    name:
+    -> Bean ka name jiske through getBean() method se Bean retrieve karte hain.
+
+    init-method:
+    -> Custom Initialization Method ka name.
+    -> Property Population complete hone ke baad Spring automatically
+       is method ko call karta hai.
+
+    destroy-method:
+    -> Custom Destruction Method ka name.
+    -> Spring Container close hone par Spring automatically
+       is method ko call karta hai.
+
+    In this program:
+
+    -> First Spring Student Bean ka object create karta hai.
+    -> Uske baad Property Tags configured hone par Setter Methods call karta hai.
+    -> Then Custom init() Method execute hota hai.
+    -> Bean use hone ke baad container.close() call karte hain.
+    -> Finally, Custom destroy() Method execute hota hai.
+
+-->
+<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P9_StudentBeanClassAndCreatedCustomDestoryMethod" name="studObj" init-method="initilizingStudnObjInstanceVrb"  destroy-method="destoryingStudnObj">
+
+
+</bean>
+
+</beans>
+
