@@ -5,26 +5,29 @@
        xsi:schemaLocation="
        http://www.springframework.org/schema/beans
        http://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+ <!--
+    Bean Creation and Property Initialization using XML
 
-  <!--
-    Bean Creation using Instance Factory Method in XML
+    class = Student Bean Class
+    name  = Bean Name
 
-    First Bean:
-    class = Factory Class name
-    id    = Factory Bean ID
+    Property Tags:
+    -> name  = Instance variable name
+    -> value = Value to be assigned
 
-    Second Bean:
-    class         = Student Bean Class
-    id            = Student Bean ID
-    factory-bean  = Factory Bean ID
-    factory-method = Instance Factory Method name
+    -> Spring Container creates the Student Bean object.
+    -> It reads the Property Tags from XML.
+    -> It internally calls the corresponding Setter Methods.
+    -> Setter Methods assign values to instance variables.
 
-    Spring Container first creates the Factory Class object as its non static method so we need object to call them.
+    Example:
+    property name="name" value="santoshi"
 
-    Then it calls stdObjectCreatn() using the Factory Bean.
-
-    The method creates and returns the Student Bean object.
+    Spring internally calls:
+    setName("santoshi");
 -->
+
 <bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P5_StudentBeanClass" name="studObj">
 <property name="id" value="012"></property>
 
