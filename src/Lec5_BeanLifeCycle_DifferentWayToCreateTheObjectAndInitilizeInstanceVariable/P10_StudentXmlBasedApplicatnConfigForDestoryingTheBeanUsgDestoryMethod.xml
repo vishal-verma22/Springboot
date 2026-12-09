@@ -5,22 +5,36 @@
        xsi:schemaLocation="
        http://www.springframework.org/schema/beans
        http://www.springframework.org/schema/beans/spring-beans.xsd">
-<!--
-    Bean Initialization using afterPropertiesSet() Method.
 
-    class = Student Bean Class
-    name  = Bean Name
+  <!--
 
-    InitializingBean Interface:
-    -> Student Bean class implements InitializingBean interface.
+   Bean Initialization using afterPropertiesSet()
+   and Bean Destruction using destroy() Method.
 
-    -> Spring automatically calls afterPropertiesSet()
-       after Property Population.
+   class:
+   -> Student Bean Class ka fully qualified class name.
 
-    -> No need to configure init-method in XML.
+   name:
+   -> Bean ka name.
+
+   InitializingBean Interface:
+   -> Student Bean class InitializingBean interface implement karti hai.
+   -> Spring automatically afterPropertiesSet() method call karta hai
+      after Property Population.
+
+   DisposableBean Interface:
+   -> Student Bean class DisposableBean interface implement karti hai.
+   -> Spring automatically destroy() method call karta hai
+      during Singleton Bean destruction.
+
+   IMPORTANT:
+   -> XML mein init-method configure karne ki zaroorat nahi hai.
+   -> XML mein destroy-method configure karne ki bhi zaroorat nahi hai.
+   -> Spring automatically dono interface methods ko call karta hai.
+
 -->
 
-<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P7_StudentBeanClassAndCreatedafterPropertiesSetMethod" name="studObj" >
+<bean class="Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable.P10_StudentBeanClassAndCreatedDestoryMethod" name="studObj" >
 
 
 </bean>

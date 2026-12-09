@@ -1,69 +1,48 @@
 package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable;
 /*
  * PS:
- * Program to demonstrate Bean Instance Variable Initialization
- * using afterPropertiesSet() Method .
+ * Program to demonstrate Bean Initialization using afterPropertiesSet()
+ * and Bean Destruction using destroy() Method.
+ *========================================================================
+ * In this program, we are implementing InitializingBean and
+ * DisposableBean interfaces.
  *
- * In this program, we are implementing the InitializingBean interface.
+ * InitializingBean:
+ * -> Provides afterPropertiesSet() method.
+ * -> Spring automatically calls this method after Property Population.
  *
- * This interface provides the afterPropertiesSet() method,
- * which is automatically called by Spring Container after
- * Bean Object Creation and Property Population.
- *
- * We override this method to initialize the Bean's instance variables.
+ * DisposableBean:
+ * -> Provides destroy() method.
+ * -> Spring automatically calls this method when the
+ *    Singleton Bean is destroyed during Container shutdown.
  *
  * NOTE:
- * Programmer ko khud method call karne ki zaroorat nahi hoti.
- * Spring Container automatically afterPropertiesSet() method call karta hai.
+ * -> Programmer ko khud in methods ko call karne ki zaroorat nahi hoti.
+ * -> Spring Container automatically dono methods ko call karta hai.
  *
  * ============================================================
- * IMPORTANT: afterPropertiesSet() Method
+ * DIFFERENT WAYS TO DESTROY THE BEAN:
  * ============================================================
  *
- * -> afterPropertiesSet() method InitializingBean interface ka method hai.
+ * i. Custom destroy() Method:
+ *    -> Programmer khud destruction method create karta hai.
+ *    -> XML ke destroy-method attribute mein method name provide karte hain.
  *
- * -> Is method ko use karne ke liye Bean class ko
- *    InitializingBean interface implement karna padta hai.
+ * ii. Using DisposableBean Interface:
+ *     -> Ye interface predefined destroy() method provide karta hai.
+ *     -> Bean class ko DisposableBean interface implement karna padta hai.
+ *     -> Spring automatically destroy() method call karta hai.
  *
- * -> Is method ka name fixed hai. Hum ise rename nahi kar sakte.
+ * iii. Using @PreDestroy Annotation:
+ *      -> Is annotation ko destruction method ke upar lagate hain.
+ *      -> Spring automatically Bean destruction se pehle is method ko call karta hai.
  *
- * -> Spring automatically is method ko call karta hai.
- *
- * -> Ye method Property Population complete hone ke baad execute hota hai.
- *
- * ============================================================
- * Execution Flow:
- *
- * Object Creation → Setter Methods (if configured) → afterPropertiesSet() → Bean Usage
- *
- ============================================================
- * Different ways to initialize Bean objects:
- * ============================================================
- *
- * a. Using Property Tags:
- *    -> XML Property Tags se instance variables ko values assign kar sakte hain.
- *
- * b. Using Explicit Initialization Methods:
- *
- *    i. Custom init() Method:
- *       -> Programmer khud initialization method create karta hai.
- *       -> Spring XML ke init-method se is method ko call karta hai.
- *
- *    ii. afterPropertiesSet() Method:
- *        -> Ye InitializingBean interface ka method hai.
- *        -> Spring automatically is method ko call karta hai.
- *
- *    iii. @PostConstruct Annotation:
- *         -> Is annotation ko initialization method ke upar lagate hain.
- *         -> Spring Bean initialization ke time is method ko call karta hai.
- *         -> Spring 5.3.x mein javax.annotation-api JAR required hai.
- 
  * ============================================================
  * 1. LOADING BEAN DEFINITIONS:
  * ============================================================
  *
  * -> Spring Container XML configuration file read karta hai.
- * -> Bean Class, Bean ID, Property Tags aur init-method ko read karta hai.
+ * -> Bean Class, Bean Name aur other Bean configuration details read karta hai.
  *
  * ============================================================
  * 2. BEAN INSTANTIATION:
@@ -75,54 +54,73 @@ package Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVari
  * 3. PROPERTY POPULATION:
  * ============================================================
  *
- *-> Agar XML mein Property Tags configured hain,
- *   toh Spring corresponding Setter Methods call karta hai.
- *-> Instance variables mein given values assign karta hai.
+ * -> Agar XML mein Property Tags configured hain,
+ *    toh Spring corresponding Setter Methods call karta hai.
  *
  * ============================================================
  * 4. BEAN INITIALIZATION:
  * ============================================================
  *
- * -> Property Population complete hone ke baad Spring
- *    automatically afterPropertiesSet() method call karta hai.
- *-> Is method mein hum additional initialization logic likh sakte hain.
-  -> In this program, afterPropertiesSet() method instance variables
-     ko new values assign karta hai.
+ * -> Property Population complete hone ke baad Spring automatically
+ *    afterPropertiesSet() method call karta hai.
+ * -> Is method mein additional initialization logic likh sakte hain.
+ *
  * ============================================================
- */ 
-import org.springframework.context.ApplicationContext;
+ * 5. BEAN USAGE:
+ * ============================================================
+ *
+ * -> getBean() method ki help se Bean retrieve karte hain.
+ * -> display() method call karke Student details display karte hain.
+ *
+ * ============================================================
+ * 6. BEAN DESTRUCTION:
+ * ============================================================
+ *
+ * -> Container close hone par Spring automatically destroy() method call karta hai.
+ * -> Is method mein cleanup logic execute kar sakte hain.
+ *
+ * ============================================================
+ * Execution Flow:
+ *
+ * Object Creation → Property Population (if configured)
+ * → afterPropertiesSet() → Bean Usage
+ * → Container Close → destroy()
+ *
+ * ============================================================
+ */
+import org.springframework.context.support.AbstractApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class P10_DestoryingTheBeanUsgDestoryMethodMainApp {
 	public static void main(String[] args) {
-
-	    /*
-	     * 1. LOADING BEAN DEFINITIONS
-	     *
-	     * -> Loads and reads the XML configuration file.
-	     * -> Reads Bean Definition and initialization method details.
-	     */
-
-	    ApplicationContext container =
+		/*
+		 * 1. LOADING BEAN DEFINITIONS
+		 *
+		 * -> Spring Container XML configuration file read karta hai.
+		 * -> Bean Class, Bean Name aur other Bean configuration details read karta hai.
+		 */
+		
+	    AbstractApplicationContext container =
 	            new ClassPathXmlApplicationContext(
-	            "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P7_StudentXmlBasedApplicatnConfigForInitilizingTheBeanInstanceVaribleUsgAfterPropertiesSetMethod.xml");
+	            "Lec5_BeanLifeCycle_DifferentWayToCreateTheObjectAndInitilizeInstanceVariable/P10_StudentXmlBasedApplicatnConfigForDestoryingTheBeanUsgDestoryMethod.xml");
 
 
 	    /*
 	     * 2. BEAN INSTANTIATION
 	     *
-	     * -> Spring creates the Student Bean object.
-	     * -> Default Constructor is invoked.
+	     * -> Spring Student Bean object create karta hai.
+	     * -> Default Constructor invoke hota hai.
 	     *
 	     * 3. PROPERTY POPULATION
 	     *
-	     * -> Spring calls Setter Methods using XML Property Tags.
+	     * -> Agar XML mein Property Tags configured hain,
+	     *    toh Spring corresponding Setter Methods call karta hai.
 	     *
 	     * 4. BEAN INITIALIZATION
 	     *
-	     * -> Spring automatically calls the configured Custom init() Method.
+	     * -> Property Population complete hone ke baad Spring automatically
+	     *    afterPropertiesSet() method call karta hai.
 	     */
-
 
 	    /*
 	     * 5. BEAN USAGE
@@ -131,11 +129,23 @@ public class P10_DestoryingTheBeanUsgDestoryMethodMainApp {
 	     * -> Calling display() method to display Student details.
 	     */
 
-	    P7_StudentBeanClassAndCreatedafterPropertiesSetMethod std =
-	            (P7_StudentBeanClassAndCreatedafterPropertiesSetMethod)
+	    P10_StudentBeanClassAndCreatedDestoryMethod std =
+	            (P10_StudentBeanClassAndCreatedDestoryMethod)
 	            container.getBean("studObj");
 
 	    std.display();
+	    
+	    /*
+	     * 6. BEAN DESTRUCTION
+	     *
+	     * -> close() method Spring Container ko close karta hai.
+	     * -> Container close hone par Spring automatically
+	     *    DisposableBean interface ka destroy() method call karta hai.
+	     * -> Is method mein cleanup logic execute hota hai.
+	     */
+
+	    container.close();
+	    container.close();
 	}
 
 }
