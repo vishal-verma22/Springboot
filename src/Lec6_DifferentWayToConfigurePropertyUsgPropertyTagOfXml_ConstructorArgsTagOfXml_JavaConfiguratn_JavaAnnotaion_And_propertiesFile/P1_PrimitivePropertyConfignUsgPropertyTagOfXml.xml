@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- XML configuration mein <property> tag ka use karke Student Bean ki 
+		primitive properties configure kar rhe he. -->
+
+	<!-- bean definitions here -->
+	<bean
+		class="Lec6_DifferentWayToConfigureNonPrimitivePropertyUsgPropertyTag_JavaConfiguratn_Constructor_usg_propertiesFile.P1_PrimitivePropertyConfignStudenBeanUsgPropertyTagOfXml"
+		id="studObj">
+		<property name="name" value="sanika"></property>
+		<property name="rollno" value="52"></property>
+		<property name="mark" value="52.3"></property>
+	</bean>
+
+</beans>
