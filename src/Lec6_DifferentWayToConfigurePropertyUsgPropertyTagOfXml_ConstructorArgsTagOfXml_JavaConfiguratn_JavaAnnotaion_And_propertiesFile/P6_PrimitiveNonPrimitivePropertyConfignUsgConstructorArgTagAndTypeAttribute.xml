@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!--
+		XML Configuration:
+
+		Student Bean ki primitive aur non-primitive properties
+		ko <constructor-arg> tag ka use karke configure karna.
+	-->
+
+	<!-- Bean Definition -->
+
+	<bean
+		class="Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsTagOfXml_JavaConfiguratn_JavaAnnotaion_And_propertiesFile.P4_PrimitiveNonPrimitivePropertyConfignStudenBeanUsgConstructorArgsOfXml"
+		id="studObj">
+
+		<!-- First constructor parameter: String name -->
+		<constructor-arg>
+			<value>vishal</value>
+		</constructor-arg>
+
+		<!-- Second constructor parameter: int rollno -->
+		<constructor-arg>
+			<value>44</value>
+		</constructor-arg>
+
+		<!-- Third constructor parameter: List<Integer> mobileNo -->
+		<constructor-arg>
+			<list>
+				<value>22</value>
+				<value>11</value>
+				<value>22</value>
+			</list>
+		</constructor-arg>
+
+		<!-- Fourth constructor parameter: Map<String, Integer> subjectAndMark -->
+		<constructor-arg>
+			<map>
+				<entry key="cp" value="22"/>
+				<entry key="java" value="98"/>
+				<entry key="python" value="99"/>
+			</map>
+		</constructor-arg>
+
+	</bean>
+
+</beans>

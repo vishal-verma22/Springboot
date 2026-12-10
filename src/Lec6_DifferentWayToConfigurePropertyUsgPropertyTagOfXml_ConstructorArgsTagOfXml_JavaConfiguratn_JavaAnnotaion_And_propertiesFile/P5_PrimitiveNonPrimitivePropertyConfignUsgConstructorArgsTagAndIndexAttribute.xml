@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+        XML Configuration:
+
+        Student Bean ki primitive aur non-primitive properties
+        ko <constructor-arg> tag ka use karke configure karna.
+
+        NOTE:
+        By default, Spring constructor arguments ko XML mein
+        diye gaye sequence ke according match karta hai.
+
+        Lekin index attribute ka use karke hum kisi bhi
+        constructor parameter ki position explicitly specify
+        kar sakte hain.
+    -->
+
+    <!-- Bean Definition -->
+
+    <bean
+        class="Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsTagOfXml_JavaConfiguratn_JavaAnnotaion_And_propertiesFile.P4_PrimitiveNonPrimitivePropertyConfignStudenBeanUsgConstructorArgsOfXml"
+        id="studObj">
+
+        <!-- Third constructor parameter:
+        
+            List<Integer> mobileNo:
+
+            List property ko configure karne ke liye
+            <list> tag ka use kiya hai.
+
+            Is argument mein index nahi diya gaya hai.
+            Spring available constructor type information
+            ke basis par ise matching parameter se resolve karta hai.
+        -->
+
+        <constructor-arg>
+            <list>
+                <value>22</value>
+                <value>11</value>
+                <value>22</value>
+            </list>
+        </constructor-arg>
+
+
+        <!-- Second constructor parameter:
+        
+            int rollno:
+
+            index="1" ka matlab hai ki ye value constructor
+            ke second parameter (rollno) ke liye hai.
+
+            index counting 0 se start hoti hai.
+        -->
+
+        <constructor-arg index="1">
+            <value>44</value>
+        </constructor-arg>
+
+
+        <!--Fourth constructor parameter:
+            Map<String, Integer> subjectAndMark:
+
+            Map property ko configure karne ke liye
+            <map> aur <entry> tags ka use kiya hai.
+
+            Is argument mein index nahi diya gaya hai.
+        -->
+
+        <constructor-arg>
+            <map>
+                <entry key="cp" value="22"/>
+                <entry key="java" value="98"/>
+                <entry key="python" value="99"/>
+            </map>
+        </constructor-arg>
+
+
+        <!-- First constructor parameter:
+            String name:
+
+            Primitive/simple String value ko <value> tag
+            ke through configure kiya hai.
+
+            Is argument mein bhi index nahi diya gaya hai.
+        -->
+
+        <constructor-arg>
+            <value>rohan</value>
+        </constructor-arg>
+
+    </bean>
+
+</beans>
