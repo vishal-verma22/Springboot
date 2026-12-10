@@ -6,47 +6,81 @@
        http://www.springframework.org/schema/beans
        http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-	<!--
-		XML Configuration:
+    <!--
+        XML Configuration:
 
-		Student Bean ki primitive aur non-primitive properties
-		ko <constructor-arg> tag ka use karke configure karna.
-	-->
+        Student Bean ki primitive aur non-primitive properties
+        ko <constructor-arg> tag aur type attribute ka use
+        karke configure karna.
+    -->
 
-	<!-- Bean Definition -->
+    <!-- Bean Definition -->
 
-	<bean
-		class="Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsTagOfXml_JavaConfiguratn_JavaAnnotaion_And_propertiesFile.P4_PrimitiveNonPrimitivePropertyConfignStudenBeanUsgConstructorArgsOfXml"
-		id="studObj">
+    <bean
+        class="Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsTagOfXml_JavaConfiguratn_JavaAnnotaion_And_propertiesFile.P4_PrimitiveNonPrimitivePropertyConfignStudenBeanUsgConstructorArgsOfXml"
+        id="studObj">
 
-		<!-- First constructor parameter: String name -->
-		<constructor-arg>
-			<value>vishal</value>
-		</constructor-arg>
+        <!--
+            First constructor parameter:
+            String name
 
-		<!-- Second constructor parameter: int rollno -->
-		<constructor-arg>
-			<value>44</value>
-		</constructor-arg>
+            type="java.lang.String" se argument ka data type
+            explicitly specify kiya hai.
+        -->
+        <constructor-arg type="java.lang.String">
+            <value>manisha</value>
+        </constructor-arg>
 
-		<!-- Third constructor parameter: List<Integer> mobileNo -->
-		<constructor-arg>
-			<list>
-				<value>22</value>
-				<value>11</value>
-				<value>22</value>
-			</list>
-		</constructor-arg>
 
-		<!-- Fourth constructor parameter: Map<String, Integer> subjectAndMark -->
-		<constructor-arg>
-			<map>
-				<entry key="cp" value="22"/>
-				<entry key="java" value="98"/>
-				<entry key="python" value="99"/>
-			</map>
-		</constructor-arg>
+        <!--
+            Second constructor parameter:
+            int rollno
 
-	</bean>
+            type="int" se primitive int data type specify
+            kiya hai.
+        -->
+        <constructor-arg type="int">
+            <value>44</value>
+        </constructor-arg>
+
+
+        <!--
+            Third constructor parameter:
+            List<Integer> mobileNo
+
+            List property ko configure karne ke liye <list>
+            aur <value> tags ka use kiya hai.
+
+            type="java.util.List" se argument ka data type
+            specify kiya hai.
+        -->
+        <constructor-arg type="java.util.List">
+            <list>
+                <value>22</value>
+                <value>11</value>
+                <value>22</value>
+            </list>
+        </constructor-arg>
+
+
+        <!--
+            Fourth constructor parameter:
+            Map<String, Integer> subjectAndMark
+
+            Map property ko configure karne ke liye <map>
+            aur <entry> tags ka use kiya hai.
+
+            type="java.util.Map" se argument ka data type
+            specify kiya hai.
+        -->
+        <constructor-arg type="java.util.Map">
+            <map>
+                <entry key="cp" value="22"/>
+                <entry key="java" value="98"/>
+                <entry key="python" value="99"/>
+            </map>
+        </constructor-arg>
+
+    </bean>
 
 </beans>
