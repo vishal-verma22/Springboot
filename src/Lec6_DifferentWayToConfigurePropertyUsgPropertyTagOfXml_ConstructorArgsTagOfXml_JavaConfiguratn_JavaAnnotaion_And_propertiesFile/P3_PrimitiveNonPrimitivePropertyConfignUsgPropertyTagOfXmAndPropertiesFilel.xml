@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<!-- XML Configuration: Student Bean ki primitive aur non-primitive properties 
+		ko <property> tag ka use karke configure karna. -->
+
+	<!-- bean definitions here -->
+
+
+	<bean
+		class="Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsTagOfXml_JavaConfiguratn_JavaAnnotaion_And_propertiesFile.P2_NonPrimitivePropertyConfignStudenBeanUsgPropertyTagOfXml"
+		id="studObj">
+
+
+		<property name="name" value="sanika"></property>
+		<property name="rollno" value="52"></property>
+		<property name="mark" value="52.3"></property>
+
+		<property name="subject">
+			<list>
+				<value> c</value>
+				<value> java</value>
+				<value> python</value>
+				<value> Ds</value>
+			</list>
+		</property>
+		<!-- 
+		<property name="subjNameAndMark"> <map> <entry key="dsa" value="66"></entry> 
+			<entry key="java" value="85"></entry> <entry key="math" value="100"></entry> 
+			</map> </property> -->
+
+	</bean>
+
+</beans>
