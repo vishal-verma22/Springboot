@@ -26,7 +26,7 @@ package Lec7_DependencyInjection_usg_Constructor_SetterMethod_in_Xml;
  *    Isse dono classes tightly coupled ho jaati hain.
  *
  * 5. Large applications mein multiple objects aur unki
- *    dependencies ko manually manage karna difficult ho jaata hai.
+ *    dependencies ko manually manage karna difficult ho jaata hai..
  *
  * 6. Object lifecycle aur dependency management ki
  *    responsibility programmer ko khud handle karni padti hai.

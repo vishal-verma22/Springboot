@@ -1,6 +1,6 @@
 package Lec7_DependencyInjection_usg_Constructor_SetterMethod_in_Xml;
 
-// car class 
+// car class ....
 public class P1_Car {
 	
 	String carName;
