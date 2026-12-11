@@ -4,13 +4,22 @@
 	xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-	<!-- * 3. Agar kisi bean ka reference doosre bean mein inject karna ho, 
-		* toh <property> tag ke saath ref attribute ka use karte hain. * * 4. Agar 
-		directly String ya primitive values inject karni ho, * toh value attribute 
-		ka use karte hain. * * 5. ref attribute mein us bean ki id specify karte 
-		hain * jiska object inject karna hai. * * Example: * <property name="engine" 
-		ref="engineObj"/> * * Yahan engineObj bean ka reference Car class ke engine 
-		* property mein inject kiya jayega. -->
+	<!--
+ * Agar kisi bean ka reference doosre bean mein inject karna ho,
+ * toh ref attribute ka use karte hain.
+ *
+ * Agar directly String ya primitive values inject karni ho,
+ * toh value attribute ka use karte hain.
+ *
+ * ref attribute mein us bean ki id specify karte hain,
+ * jiska object inject karna hai.
+ *
+ * Example:
+ * <constructor-arg ref="engineObj"/>
+ *
+ * Yahan engineObj bean ka reference Car class ke constructor
+ * mein inject kiya jayega.
+-->
 
 	<!-- Car class bean -->
 
