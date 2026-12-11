@@ -1,39 +1,37 @@
 package Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsTagOfXml_JavaConfiguratn_JavaAnnotaion_And_propertiesFile;
-
 /*
  * PS:
- * Program to demonstrate the configuration of non-primitive (List, ArrayList,
- * Set, Map, custom objects, etc.) properties using XML <property> tag.
+ * Program to demonstrate the configuration of primitive and
+ * non-primitive (List, Map, etc.) properties using
+ * Java-Based Configuration (@Configuration and @Bean).
  *
- * 2. XML file mein primitive properties ki values ko directly
- *    value attribute ka use karke configure (set) kar sakte hain.
+ * 1. In Java-Based Configuration, we can configure bean properties
+ *    by creating and initializing objects inside a @Bean method.
  *
- * 3. Lekin non-primitive properties ko directly value attribute se
- *    configure nahi kar sakte. Non-primitive property ke data type
- *    ke according hume appropriate XML tag ka use karna padta hai.
+ * 2. We can initialize primitive and non-primitive properties
+ *    in two ways:
  *
- *    <list>, <set>, <map> ya <ref> jaise tags ka use <property>
- *    tag ke andar karke required values configure (set) kar sakte hain.
+ *    a) Constructor-Based Initialization:
+ *       We can pass primitive and non-primitive values directly
+ *       through the parameterized constructor while creating
+ *       the bean object.
  *
- *    Example:
+ *    b) Setter-Based Initialization:
+ *       We can create the bean object using a no-argument
+ *       constructor and initialize its properties by calling
+ *       setter methods.
  *
- *    List Property:
- *    <property name="subject">
- *        <list>   -->xml  list tag
- *            <value>Java</value>
- *            <value>Python</value>
- *        </list>
- *    </property>
+ * 3. Primitive properties like String and int are initialized
+ *    by directly passing their values.
  *
- *    Map Property:
- *    <property name="studentDetails">
- *        <map>  ->xml  map tag
- *            <entry key="name" value="Vishal"/>
- *            <entry key="rollno" value="66"/>
- *        </map>
- *    </property>
+ * 4. Non-primitive properties like List and Map are initialized
+ *    by creating their respective objects (ArrayList and HashMap)
+ *    and passing them to the constructor or setter methods.
+ *
+ * 5. The @Bean annotation is used to register the returned
+ *    object as a Spring Bean in the Spring IoC Container.
+ *
  */
-
 
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;

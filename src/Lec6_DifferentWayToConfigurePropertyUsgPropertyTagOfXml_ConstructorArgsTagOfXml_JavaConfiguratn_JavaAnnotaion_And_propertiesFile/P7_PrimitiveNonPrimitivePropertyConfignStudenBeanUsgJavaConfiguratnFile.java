@@ -3,14 +3,23 @@ package Lec6_DifferentWayToConfigurePropertyUsgPropertyTagOfXml_ConstructorArgsT
 import java.util.List;
 import java.util.Map;
 
-// student bean class
-
-//PS:
-//Program to demonstrate the configuration of primitive and
-//non-primitive (List, Map, etc.) properties using XML
-//<constructor-arg> tag.
-
-//List and Map are non-primitive data types here.
+/*
+ *
+ * Student Bean class containing primitive and non-primitive
+ * instance variables.
+ *
+ * 1. Primitive properties:
+ *    String name and int rollno.
+ *
+ * 2. Non-primitive properties:
+ *    List<Integer> mobileNo and Map<String, Integer> subjectAndMark.
+ *
+ * 3. Provides a parameterized constructor and setter methods
+ *    to initialize the instance variables.
+ *
+ * 4. Provides a display() method to display the student details.
+ *
+ */
 
 
 
@@ -21,7 +30,7 @@ public class P7_PrimitiveNonPrimitivePropertyConfignStudenBeanUsgJavaConfiguratn
 	private List<Integer> mobileNo;
 	private Map<String, Integer> subjectAndMark;
 
-	// if we want to initlize from constructor
+	// if we want to initlize the property value from constructor
 	P7_PrimitiveNonPrimitivePropertyConfignStudenBeanUsgJavaConfiguratnFile(String name, int rollno,
 			List<Integer> mobileNo, Map<String, Integer> subjectAndMark) {
 
