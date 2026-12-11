@@ -8,7 +8,6 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 /*
- * PS:
  * Student Bean class containing primitive and non-primitive
  * instance variables configured using Java Annotations.
  *
