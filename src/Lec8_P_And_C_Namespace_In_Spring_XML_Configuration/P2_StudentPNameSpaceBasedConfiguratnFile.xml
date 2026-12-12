@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p" 
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+ <!--	xmlns:p="http://www.springframework.org/schema/p" 
+   Added  this in above to Enable p NameSpace -->
+<!--
+    NOTE:
+    1. Yahan P Namespace ko enable karne ke liye xmlns:p declare kiya hai.
+
+    2. Simple properties ko configure karne ke liye p:name,
+       p:rollNo, p:admissionYear etc. attributes use kiye hain.
+
+    3. Collection properties jaise marks aur subjects ke liye
+       normal <property> + <list> + <value> tags use kiye hain.
+
+    4. P Namespace use karne se simple properties ke liye
+       baar-baar <property> tags likhne ki zarurat nahi hoti.
+-->
+	<bean id="studentObj"
+		class="Lec8_P_And_C_Namespace_In_Spring_XML_Configuration.P1_StudentInfoBeanclass"
+
+		p:name="priya gupta" 
+		p:rollNo="66" 
+		p:admissionYear="2023-24"
+		p:scholarshipStatus="Approved" 
+		p:feesPaid="Yes">
+		
+		<property name="marks">
+			 <list> 
+			 <value>90</value> 
+			 <value>80</value> 
+			 <value>85</value> 
+			<value>65</value>
+			 </list> 
+			 </property> 
+			 <property name="subjects"> 
+			 <list> <value>Java</value> 
+			<value>Python</value>
+			 <value>Spring</value>
+			  <value>DBMS</value>
+			   </list> 
+			 </property> 
+
+
+		<!-- <property name="name" value="Vishal" /> 
+		<property name="rollNo" value="66" 
+			/> <property name="marks">
+			 <list> 
+			 <value>90</value> 
+			 <value>80</value> 
+			 <value>85</value> 
+			<value>65</value>
+			 </list> 
+			 </property> 
+			 <property name="subjects"> 
+			 <list> <value>Java</value> 
+			<value>Python</value>
+			 <value>Spring</value>
+			  <value>DBMS</value>
+			   </list> 
+			   </property> 
+			<property name="admissionYear" value="2023-24" /> 
+			<property name="scholarshipStatus" 
+			value="Approved" /> 
+			<property name="feesPaid" value="Yes" /> -->
+
+
+
+	</bean>
+</beans>
