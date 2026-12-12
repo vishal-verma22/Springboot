@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- * 3. Agar kisi bean ka reference doosre bean mein inject karna ho, 
+		* toh <property> tag ke saath ref attribute ka use karte hain. * * 4. Agar 
+		directly String ya primitive values inject karni ho, * toh value attribute 
+		ka use karte hain. * * 5. ref attribute mein us bean ki id specify karte 
+		hain * jiska object inject karna hai. * * Example: * <property name="engine" 
+		ref="engineObj"/> * * Yahan engineObj bean ka reference Car class ke engine 
+		* property mein inject kiya jayega. -->
+
+	<!-- Car class bean -->
+
+	<bean
+		class="Lec7_DependencyInjection_usg_Constructor_SetterMethod_in_Xml.P5_CarJavaBeanClassForCircularDI"
+		id="carObj">
+		<property name="carName" value="maruti"></property>
+		<property name="modelNo" value="235"></property>
+		<property name="color" value="red"></property>
+		<property name="engine" ref="engineObj"></property>       <!-- dependency injection achieving -->
+
+
+
+
+	</bean>
+
+	<!-- Engine class bean -->
+	<bean
+		class="Lec7_DependencyInjection_usg_Constructor_SetterMethod_in_Xml.P5_EngineJavaBeanClassForCircularDI"
+		id="engineObj">
+		<property name="engineNo" value="2563"></property>
+		<property name="engineBackup" value="full power backup"></property>
+		<property name="engineCost" value="2000"></property>
+		<property name="carDetails" ref="carObj"></property>       <!-- dependency injection achieving -->
+		
+
+	</bean>
+
+</beans>
