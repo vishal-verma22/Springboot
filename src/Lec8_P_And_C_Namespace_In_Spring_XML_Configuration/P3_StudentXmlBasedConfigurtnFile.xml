@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="studentObj"
+		class="Lec8_P_And_C_Namespace_In_Spring_XML_Configuration.P3_StudentInfoBeanclass">
+
+		<constructor-arg value="sanika jadhav" />
+
+		<constructor-arg  value="66" />
+
+		<constructor-arg name="marks">
+			<list>
+				<value>90</value>
+				<value>80</value>
+				<value>85</value>
+				<value>65</value>
+			</list>
+		</constructor-arg>
+
+		<constructor-arg name="subjects">
+			<list>
+				<value>Java</value>
+				<value>Python</value>
+				<value>Spring</value>
+				<value>DBMS</value>
+			</list>
+		</constructor-arg>
+
+		<constructor-arg name="admissionYear" value="2023-24" />
+
+		<constructor-arg name="scholarshipStatus" value="Approved" />
+
+		<constructor-arg name="feesPaid" value="Yes" />
+
+	</bean>
+</beans>
