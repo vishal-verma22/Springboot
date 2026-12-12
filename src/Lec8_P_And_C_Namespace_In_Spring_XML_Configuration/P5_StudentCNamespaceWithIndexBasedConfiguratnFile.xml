@@ -6,29 +6,30 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 <!--
     xmlns:c="http://www.springframework.org/schema/c"
-    Added this in above to Enable C Namespace.
+    Added this above to enable C Namespace.
 
     NOTE:
     1. Yahan C Namespace ko enable karne ke liye xmlns:c declare kiya hai.
-    2. Constructor arguments configure karne ke liye c:name,
-       c:rollNo etc. attributes use kiye hain.
-    3. Collection arguments jaise marks aur subjects ke liye
-       normal <constructor-arg> + <list> tags use kiye hain.
-    4. C Namespace se baar-baar <constructor-arg> tags likhne
-       ki zarurat nahi hoti.
+    2. Constructor arguments configure karne ke liye c:_0, c:_1,
+       c:_2 etc. index-based attributes use kiye hain.
+    3. Collection arguments jaise marks aur subjects ko configure
+       karne ke liye normal <constructor-arg> + <list> tags use kiye hain.
+    4. Index 0 se start hota hai aur constructor parameters ki
+       position ko represent karta hai.
+    5. C Namespace se simple constructor arguments configure karne
+       ke liye baar-baar <constructor-arg> tags likhne ki zarurat nahi hoti.
 -->
-
 
 	<bean id="studentObj"
 		class="Lec8_P_And_C_Namespace_In_Spring_XML_Configuration.P4_StudentInfoBeanclass"
 
-		c:name="santoshi verma " 
-		c:rollNo="66" 
-		c:admissionYear="2023-24"
-		c:scholarshipStatus="Approved" 
+		c:_0="manisha verma " 
+		c:_1="66" 
+		c:_2="2023-24"
+		c:_3="Approved" 
 		c:feesPaid="Yes">
 		
-		<constructor-arg name="marks">
+		<constructor-arg name="marks" index="4">
 			 <list> 
 			 <value>90</value> 
 			 <value>80</value> 
@@ -36,7 +37,7 @@
 			<value>65</value>
 			 </list> 
 			 </constructor-arg> 
-			 <constructor-arg name="subjects"> 
+			 <constructor-arg name="subjects" index="5"> 
 			 <list> <value>Java</value> 
 			<value>Python</value>
 			 <value>Spring</value>
