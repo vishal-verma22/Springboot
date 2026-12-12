@@ -6,6 +6,18 @@ package Lec8_P_And_C_Namespace_In_Spring_XML_Configuration;
  * using C Namespace in Spring XML configuration.
  *
  * NOTE:
+ * 
+ 
+ * 1. Constructor arguments ko configure karte waqt name attribute
+ *    use karne par XML mein arguments ka sequence constructor ke
+ *    parameter sequence se different ho sakta hai.
+ *
+ * 2. Spring parameter name ke basis par corresponding argument ko
+ *    identify karta hai, na ki uski position ke basis par.
+ *
+ * 3. Iske liye constructor parameter names ka metadata available
+ *    hona zaroori hai.
+ *========================================================================
  * 1. In this program, we configure Student Bean constructor arguments
  *    directly as attributes of the <bean> tag using C Namespace.
  *

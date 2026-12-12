@@ -6,99 +6,110 @@ import java.util.List;
 
 public class P4_StudentInfoBeanclass {
 
-    private String name;
-    private String rollNo;
-    private List<Integer> marks;
-    private List<String> subjects;
-    private String admissionYear;
-    private String scholarshipStatus;
-    private String feesPaid;
+	private String name;
+	private String rollNo;
+	private List<Integer> marks;
+	private List<String> subjects;
+	private String admissionYear;
+	private String scholarshipStatus;
+	private String feesPaid;
 
-    // ==================== PARAMETERIZED CONSTRUCTOR ====================
+	// ==================== PARAMETERIZED CONSTRUCTOR ====================
 
-    public P4_StudentInfoBeanclass(String name, String rollNo,
-            List<Integer> marks, List<String> subjects,
-            String admissionYear, String scholarshipStatus,
-            String feesPaid) {
+	public P4_StudentInfoBeanclass(String name, String rollNo, List<Integer> marks, List<String> subjects,
+			String admissionYear, String scholarshipStatus, String feesPaid) {
 
-        this.name = name;
-        this.rollNo = rollNo;
-        this.marks = marks;
-        this.subjects = subjects;
-        this.admissionYear = admissionYear;
-        this.scholarshipStatus = scholarshipStatus;
-        this.feesPaid = feesPaid;
-    }
+		this.name = name;
+		this.rollNo = rollNo;
+		this.marks = marks;
+		this.subjects = subjects;
+		this.admissionYear = admissionYear;
+		this.scholarshipStatus = scholarshipStatus;
+		this.feesPaid = feesPaid;
+	}
 
-    // ==================== GETTERS AND SETTERS ====================
+	public P4_StudentInfoBeanclass(String name, String rollNo,
 
-    public String getName() {
-        return name;
-    }
+			String admissionYear, String scholarshipStatus, List<Integer> marks, List<String> subjects,
+			String feesPaid) {
 
-    public void setName(String name) {
-        this.name = name;
-    }
+		this.name = name;
+		this.rollNo = rollNo;
+		this.marks = marks;
+		this.subjects = subjects;
+		this.admissionYear = admissionYear;
+		this.scholarshipStatus = scholarshipStatus;
+		this.feesPaid = feesPaid;
+	}
 
-    public String getRollNo() {
-        return rollNo;
-    }
+	// ==================== GETTERS AND SETTERS ====================
 
-    public void setRollNo(String rollNo) {
-        this.rollNo = rollNo;
-    }
+	public String getName() {
+		return name;
+	}
 
-    public List<Integer> getMarks() {
-        return marks;
-    }
+	public void setName(String name) {
+		this.name = name;
+	}
 
-    public void setMarks(List<Integer> marks) {
-        this.marks = marks;
-    }
+	public String getRollNo() {
+		return rollNo;
+	}
 
-    public List<String> getSubjects() {
-        return subjects;
-    }
+	public void setRollNo(String rollNo) {
+		this.rollNo = rollNo;
+	}
 
-    public void setSubjects(List<String> subjects) {
-        this.subjects = subjects;
-    }
+	public List<Integer> getMarks() {
+		return marks;
+	}
 
-    public String getAdmissionYear() {
-        return admissionYear;
-    }
+	public void setMarks(List<Integer> marks) {
+		this.marks = marks;
+	}
 
-    public void setAdmissionYear(String admissionYear) {
-        this.admissionYear = admissionYear;
-    }
+	public List<String> getSubjects() {
+		return subjects;
+	}
 
-    public String getScholarshipStatus() {
-        return scholarshipStatus;
-    }
+	public void setSubjects(List<String> subjects) {
+		this.subjects = subjects;
+	}
 
-    public void setScholarshipStatus(String scholarshipStatus) {
-        this.scholarshipStatus = scholarshipStatus;
-    }
+	public String getAdmissionYear() {
+		return admissionYear;
+	}
 
-    public String getFeesPaid() {
-        return feesPaid;
-    }
+	public void setAdmissionYear(String admissionYear) {
+		this.admissionYear = admissionYear;
+	}
 
-    public void setFeesPaid(String feesPaid) {
-        this.feesPaid = feesPaid;
-    }
+	public String getScholarshipStatus() {
+		return scholarshipStatus;
+	}
 
-    // ==================== DISPLAY METHOD ====================
+	public void setScholarshipStatus(String scholarshipStatus) {
+		this.scholarshipStatus = scholarshipStatus;
+	}
 
-    public void displayStudentInfo() {
+	public String getFeesPaid() {
+		return feesPaid;
+	}
 
-        System.out.println("Student Name       : " + name);
-        System.out.println("Roll Number        : " + rollNo);
-        System.out.println("Marks              : " + marks);
-        System.out.println("Subjects           : " + subjects);
-        System.out.println("Admission Year     : " + admissionYear);
-        System.out.println("Scholarship Status : " + scholarshipStatus);
-        System.out.println("Fees Paid          : " + feesPaid);
-    }
+	public void setFeesPaid(String feesPaid) {
+		this.feesPaid = feesPaid;
+	}
+
+	// ==================== DISPLAY METHOD ====================
+
+	public void displayStudentInfo() {
+
+		System.out.println("Student Name       : " + name);
+		System.out.println("Roll Number        : " + rollNo);
+		System.out.println("Marks              : " + marks);
+		System.out.println("Subjects           : " + subjects);
+		System.out.println("Admission Year     : " + admissionYear);
+		System.out.println("Scholarship Status : " + scholarshipStatus);
+		System.out.println("Fees Paid          : " + feesPaid);
+	}
 }
-
