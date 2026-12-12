@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="studentObj"
+		class="Lec8_P_And_C_Namespace_In_Spring_XML_Configuration.P1_StudentInfoBeanclass">
+
+		<property name="name" value="Vishal" />
+
+		<property name="rollNo" value="66" />
+
+		<property name="marks">
+			<list>
+				<value>90</value>
+				<value>80</value>
+				<value>85</value>
+				<value>65</value>
+			</list>
+		</property>
+
+		<property name="subjects">
+			<list>
+				<value>Java</value>
+				<value>Python</value>
+				<value>Spring</value>
+				<value>DBMS</value>
+			</list>
+		</property>
+
+		<property name="admissionYear" value="2023-24" />
+
+		<property name="scholarshipStatus" value="Approved" />
+
+		<property name="feesPaid" value="Yes" />
+
+	</bean>
+</beans>
