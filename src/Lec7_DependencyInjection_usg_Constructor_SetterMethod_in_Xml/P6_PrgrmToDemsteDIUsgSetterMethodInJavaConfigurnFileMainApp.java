@@ -1,5 +1,8 @@
 package Lec7_DependencyInjection_usg_Constructor_SetterMethod_in_Xml;
-/*
+/*NOTE 
+ * =>For java bean class we used P2 i.e P2_CarJavaBeanClassForDi, 
+ * 									    P2_EngineJavaBeanClassForDi
+ * 
  * PS:
  * Program to demonstrate Setter-based Dependency Injection
  * using Java-based Configuration with @Configuration
