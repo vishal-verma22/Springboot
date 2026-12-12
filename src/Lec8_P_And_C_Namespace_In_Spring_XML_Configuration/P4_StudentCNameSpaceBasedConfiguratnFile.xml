@@ -1,49 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xmlns:p="http://www.springframework.org/schema/p" 
+	xmlns:c="http://www.springframework.org/schema/c" 
 	xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
-
- <!--	xmlns:p="http://www.springframework.org/schema/p" 
-   Added  this in above to Enable p NameSpace -->
 <!--
+    xmlns:c="http://www.springframework.org/schema/c"
+    Added this in above to Enable C Namespace.
+
     NOTE:
-    1. Yahan P Namespace ko enable karne ke liye xmlns:p declare kiya hai.
-
-    2. Simple properties ko configure karne ke liye p:name,
-       p:rollNo, p:admissionYear etc. attributes use kiye hain.
-
-    3. Collection properties jaise marks aur subjects ke liye
-       normal <property> + <list> + <value> tags use kiye hain.
-
-    4. P Namespace use karne se simple properties ke liye
-       baar-baar <property> tags likhne ki zarurat nahi hoti.
+    1. Yahan C Namespace ko enable karne ke liye xmlns:c declare kiya hai.
+    2. Constructor arguments configure karne ke liye c:name,
+       c:rollNo etc. attributes use kiye hain.
+    3. Collection arguments jaise marks aur subjects ke liye
+       normal <constructor-arg> + <list> tags use kiye hain.
+    4. C Namespace se baar-baar <constructor-arg> tags likhne
+       ki zarurat nahi hoti.
 -->
-	<bean id="studentObj"
-		class="Lec8_P_And_C_Namespace_In_Spring_XML_Configuration.P1_StudentInfoBeanclass"
 
-		p:name="priya gupta" 
-		p:rollNo="66" 
-		p:admissionYear="2023-24"
-		p:scholarshipStatus="Approved" 
-		p:feesPaid="Yes">
+
+	<bean id="studentObj"
+		class="Lec8_P_And_C_Namespace_In_Spring_XML_Configuration.P4_StudentInfoBeanclass"
+
+		c:name="santoshi verma " 
+		c:rollNo="66" 
+		c:admissionYear="2023-24"
+		c:scholarshipStatus="Approved" 
+		c:feesPaid="Yes">
 		
-		<property name="marks">
+		<constructor-arg name="marks">
 			 <list> 
 			 <value>90</value> 
 			 <value>80</value> 
 			 <value>85</value> 
 			<value>65</value>
 			 </list> 
-			 </property> 
-			 <property name="subjects"> 
+			 </constructor-arg> 
+			 <constructor-arg name="subjects"> 
 			 <list> <value>Java</value> 
 			<value>Python</value>
 			 <value>Spring</value>
 			  <value>DBMS</value>
 			   </list> 
-			 </property> 
+			 </constructor-arg> 
 
 
 		<!-- <property name="name" value="Vishal" /> 
@@ -71,4 +70,5 @@
 
 
 	</bean>
+	
 </beans>
