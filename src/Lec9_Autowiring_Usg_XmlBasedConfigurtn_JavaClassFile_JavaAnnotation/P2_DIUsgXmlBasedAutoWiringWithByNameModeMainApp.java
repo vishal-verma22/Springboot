@@ -4,7 +4,7 @@ package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
 /*
  * PS:
  * Program to demonstrate Dependency Injection using XML-based Autowiring
- * with byName mode in Spring.
+ * with byType mode in Spring.
  * 
  ==================================================================
   Autowiring is a feature of Spring Framework in which Spring Container
@@ -23,9 +23,9 @@ package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
  *
   MODES OF AUTOWIRING in xml : 
  * i. no
- * ii. byName
- *iii. byType
- * iv. constructor
+ * ii.byName
+ *iii.byType
+ * iv.constructor
   
   .i no:
  *    No Autowiring is performed. It is the default mode.

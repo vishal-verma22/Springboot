@@ -26,6 +26,18 @@ public class P2_StudentBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode {
 
 	
 
+	public P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode getAddress() {
+		return address;
+	}
+	public void setAddress(P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode address) {
+		this.address = address;
+	}
+	public P2_SubjectBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode getSubject() {
+		return subject;
+	}
+	public void setSubject(P2_SubjectBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode subject) {
+		this.subject = subject;
+	}
 	public void display() {
 		
 		System.out.println("Student details");
