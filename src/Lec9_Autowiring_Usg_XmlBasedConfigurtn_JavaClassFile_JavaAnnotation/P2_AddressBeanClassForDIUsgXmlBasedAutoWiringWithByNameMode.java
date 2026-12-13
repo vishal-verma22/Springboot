@@ -1,10 +1,13 @@
 package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
 
-public class P1_AddressBeanClassForXmlBasedAutoWiring {
+//Address bean class
+
+public class  P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode {
 	
 	private int houseNo;
 	private  String city;
 	private int pincode;
+	
 	
 	
 	public String getCity() {
