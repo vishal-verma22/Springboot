@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!--
+	     Manual Dependency Injection using XML-Based Configuration.
+
+	     NOTE:
+	     1. Yahan Student Bean ke andar Address Bean ko manually inject kiya hai.
+	     2. ref attribute ka use karke addressObj Bean ka reference provide kiya hai.
+	     3. Yahan Autowiring ka use nahi kiya gaya hai.
+	-->
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P1_StudentBeanClassForXmlBasedManualDI"
+		id="studObj">
+
+		<property name="name" value="santoshi devi">
+		</property>
+
+		<property name="rollNo" value="2">
+		</property>
+
+		<property name="address" ref="addressObj">
+		</property>
+
+	</bean>
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P1_AddressBeanClassForXmlBasedManualDI"
+		id="addressObj">
+
+		<property name="pincode" value="400709">
+		</property>
+
+		<property name="city" value="dadar">
+		</property>
+
+		<property name="houseNo" value="008 500">
+		</property>
+
+	</bean>
+
+</beans>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- bean definitions here -->
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P1_StudentBeanClassForXmlBasedAutoWiring"
+		id="studObj">
+		<property name="name" value="pokhni devi">
+		</property>
+		<property name="rollNo" value="25">
+		</property>
+		
+		<property name="address" ref="addressObj">
+		</property>
+		
+
+
+
+	</bean>
+
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P1_AddressBeanClassForXmlBasedAutoWiring"
+		id="addressObj">
+
+		<property name="pincode" value="400701">
+		</property>
+		<property name="city" value="Navi mumbai">
+		</property>
+		<property name="houseNo" value="008">
+		</property>
+
+
+	</bean>
+</beans>
