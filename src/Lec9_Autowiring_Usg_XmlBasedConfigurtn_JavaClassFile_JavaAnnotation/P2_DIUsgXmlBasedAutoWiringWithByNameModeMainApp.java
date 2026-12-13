@@ -33,6 +33,7 @@ package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
  * ii. byName:
  *    Spring matches the dependency property's name with the Bean ID or
  *    registered Bean name defined in the XML configuration file.
+ *   -Its uses setter method Di internally
  *
  * iii. byType:
  *    Spring matches the dependency property's data type with the
