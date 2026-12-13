@@ -2,99 +2,144 @@ package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
 
 
 /*
+ * Note:
+ * In this program, we have used the following Bean Classes:
+ *
+ * 1. P2_StudentBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode.java
+ * 2. P2_SubjectBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode.java
+ * 3. P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode.java
+ *
  * PS:
  * Program to demonstrate Dependency Injection using XML-based Autowiring
- * with byName mode in Spring.
- * 
- ==================================================================
-  Autowiring is a feature of Spring Framework in which Spring Container
-  automatically identifies and injects the required dependency into a
-  dependent Bean without explicitly specifying the dependency reference.
+ * with byType mode in Spring.
  *
- * TYPES / APPROACHES OF AUTOWIRING:
+ * ========================================================================
+ *
+ * AUTOWIRING:
+ *
+ * Autowiring is a feature of Spring Framework in which Spring Container
+ * automatically identifies and injects the required dependency into a
+ * dependent Bean without explicitly specifying the dependency reference.
+ *
+ * TYPES / APPROACHES OF DEPENDENCY CONFIGURATION:
+ *
  * 1. XML-Based Autowiring
- * 2. Annotation-Based Autowiring
- * 3. Java-Based Configuration Autowiring
- * 4. Component Scanning based Autowiring
-
+ * 2. Annotation-Based Dependency Injection
+ * 3. Java-Based Configuration
+ * 4. Component Scanning
+ *
  * 1. XML-Based Autowiring:
  *    Dependency injection is performed by configuring autowiring
  *    in the XML configuration file.
  *
-  MODES OF AUTOWIRING in xml : 
- * i. no
- * ii. byName
- *iii. byType
- * iv. constructor
-  
-  .i no:
- *    No Autowiring is performed. It is the default mode.
+ *    MODES OF AUTOWIRING IN XML:
  *
- * ii. byName:
- *    Spring matches the dependency property's name with the Bean ID or
- *    registered Bean name defined in the XML configuration file.
- *   -Its uses setter method Di internally
+ *    i. no
+ *    ii. byName
+ *    iii. byType
+ *    iv. constructor
  *
- * iii. byType:
- *    Spring matches the dependency property's data type with the
- *    available Bean's class type.
+ *    i. no:
+ *       No autowiring is performed. It is the default mode.
  *
- * iv. constructor:
- *    Spring injects dependencies by matching constructor parameter types
- *    with the available Beans.
+ *    ii. byName:
+ *        Spring matches the dependency property's name with the
+ *        Bean ID or registered Bean name defined in the XML file.
  *
-
+ *        - It uses setter method DI internally.
  *
- * 2. Annotation-Based Autowiring:
- *    Dependency injection is performed using @Autowired annotation.
+ *    iii. byType:
+ *         Spring matches the dependency property's data type with
+ *         the available Bean's class type.
  *
- *    a. Using @Autowired with setter method
- *    b. Using @Autowired with constructor
- *    c. Using @Autowired with instance variable (Field Injection)
+ *         - It uses setter method DI internally.
+ *         - Only one matching Bean of the required type should be available.
+ *
+ *    iv. constructor:
+ *        Spring injects dependencies by matching constructor parameter
+ *        types with the available Beans.
+ *
+ * 2. Annotation-Based Dependency Injection:
+ *    Dependency injection is performed using annotations like @Autowired.
+ *
+ *    a. Using @Autowired with setter method.
+ *    b. Using @Autowired with constructor.
+ *    c. Using @Autowired with instance variable (Field Injection).
  *
  * 3. Java-Based Configuration:
- *    Dependency injection is configured using Java configuration
+ *    Beans and their dependencies are configured using Java configuration
  *    classes with @Configuration and @Bean.
  *
  * 4. Component Scanning:
- *    Spring automatically detects classes annotated with
- *    @Component and its specializations using @ComponentScan
- *    and registers them as Beans.
+ *    Spring automatically detects classes annotated with @Component
+ *    and its specializations using @ComponentScan and registers them as Beans.
  *
  * NOTE:
  * 1. XML-Based Autowiring uses autowire modes.
- * 2. Annotation-Based Autowiring uses annotations like @Autowired.
+ * 2. Annotation-Based DI uses annotations like @Autowired.
  * 3. Java-Based Configuration uses @Configuration and @Bean.
+ * 4. Component Scanning is used to detect and register component Beans.
+ *
  * ========================================================================
+ *
  * Main Logic:
  *
- * 1. Yahan ClassPathXmlApplicationContext ka use karke XML configuration file load ki hai.
+ * 1. Yahan ClassPathXmlApplicationContext ka use karke XML configuration
+ *    file load ki hai.
  *
- * 2. Spring Container XML file mein defined Student aur Address Beans ko create karta hai.
+ * 2. Spring Container XML file mein defined Student, Address aur Subject
+ *    Beans ko create karta hai.
  *
- * 3. Student Bean mein Address Bean ki dependency required hai.
+ * 3. Student Bean mein Address aur Subject Beans ki dependencies required hain.
  *
- * 4. Yahan XML mein autowire="byName" ka use kiya hai, jisme Spring
- *    dependent class ki dependency property ke name ke according XML
- *    configuration file mein matching Bean ID search karta hai.
+ * 4. Yahan XML mein autowire="byType" ka use kiya hai, jisme Spring
+ *    dependent class ki dependency property ke data type ke according
+ *    matching Bean search karta hai.
  *
- * 5. Student class mein address naam ki dependency property hai,
- *    isliye Spring Container XML file mein address naam ki Bean ID
- *    search karta hai aur matching Bean ko automatically inject karta hai.
+ * 5. Student class mein address aur subject naam ki non-primitive
+ *    dependency properties hain.
  *
- * 6. Yahan manually ref attribute provide nahi kiya hai. Spring Container
- *    automatically matching Bean ko identify karke dependency inject karta hai.
+ * 6. Spring Container address property ke type ke according Address Bean
+ *    aur subject property ke type ke according Subject Bean identify karta hai.
  *
- * 7. getBean() method ka use karke Student aur Address Bean ke objects retrieve kiye hain.
+ * 7. Matching Beans ko setter methods ke through automatically inject karta hai.
  *
- * 8. display() method call karke dono Beans ka data display kiya hai.
+ * 8. Yahan manually ref attribute provide nahi kiya hai.
+ *    Spring Container automatically matching Beans ko identify karke
+ *    dependencies inject karta hai.
  *
- 
- * NOTE:
+ * 9. getBean() method ka use karke Student, Address aur Subject Beans
+ *    ke objects retrieve kiye hain.
  *
- * 1. Yahan XML-based Autowiring ka use kiya gaya hai.
- * 2. byName mode mein property name aur Bean ID same hona chahiye.
+ * 10. display() method call karke sabhi Beans ka data display kiya hai.
  *
+ * NOTE: SETTER METHOD AND CONSTRUCTOR REQUIREMENT:
+ *
+ * 1. XML-Based Autowiring:
+ *
+ *    a. byName & byType::
+ *       - Dependency property ke corresponding setter method ko
+ *         Java Bean class mein define karna zaroori hai.
+ *       - XML configuration file mein dependency ke liye manually
+ *         <property> tag aur ref attribute define karne ki requirement
+ *         nahi hoti, kyunki Spring automatically matching Bean identify
+ *         karke dependency inject karta hai.
+ *
+ *       
+ *    b. constructor:
+ *       - Java Bean class mein required parameterized constructor
+ *         define karna zaroori hai.
+ *       - Setter method define karne ki requirement nahi hoti,
+ *         kyunki Spring constructor ke through dependency inject karta hai.
+ *         
+ *         
+ * 1. Yahan XML-Based Autowiring ka use kiya gaya hai.
+ * 2. byType mode mein dependency property ka data type aur matching
+ *    Bean ka class type compatible hona chahiye.
+ * 3. Agar same type ke multiple matching Beans available hain,
+ *    toh byType autowiring ambiguity error de sakta hai.
+ *
+ * ========================================================================
  */
 
 
