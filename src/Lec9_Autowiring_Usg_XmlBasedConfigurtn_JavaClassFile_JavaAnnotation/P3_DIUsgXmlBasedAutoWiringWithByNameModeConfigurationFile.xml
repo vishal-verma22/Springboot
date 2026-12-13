@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!--
+	     AUTOWIRING:
+
+	     1. Autowiring ka use karke Spring Container automatically
+	        required dependency ko identify aur inject karta hai.
+
+	     2. Yahan byName mode ka use kiya gaya hai.
+
+	     3. byName mode mein Spring dependent Bean ki property name ke
+	        according matching Bean ID search karta hai.
+
+	     4. Student class mein address naam ki property hai aur
+	        Address Bean ki ID bhi address hai.
+
+	     5. Isliye Spring Container automatically Address Bean ko
+	        Student Bean mein inject kar deta hai.
+
+	     6. Yahan manually ref attribute provide karne ki
+	        requirement nahi hai.
+	-->
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_StudentBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+		id="studObj" autowire="byType">
+
+		<property name="name" value="vishal verma">
+		</property>
+
+		<property name="rollNo" value="66">
+		</property>
+
+		<!--
+		<property name="address" ref="address">
+		</property>
+
+		Manual Dependency Injection:
+		Yahan ref attribute ke through manually dependency inject karte hain.
+		Autowiring use karne par iski requirement nahi hai.
+		-->
+
+	</bean>
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+		name="address">     
+ <!--
+       NOTE:
+       Yahan name="address" rakha hai kyunki Student class mein
+       dependency property ka naam bhi address hai.
+
+       byName mode mein Spring matching Bean name search karke
+       dependency automatically inject karta hai.
+    -->
+
+		<property name="pincode" value="400701">
+		</property>
+
+		<property name="city" value="Navi mumbai">
+		</property>
+
+		<property name="houseNo" value="008">
+		</property>
+
+	</bean>
+	
+	<bean
+    class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_SubjectBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+    id="subject">
+
+
+ <!--
+       NOTE:
+       Yahan id="subject" rakha hai kyunki Subject class mein
+       dependency property ka naam bhi subject hai.
+
+       byName mode mein Spring matching Bean name search karke
+       dependency automatically inject karta hai.
+    -->
+    <property name="subjectName" >
+<list>
+<value>"java"</value>
+<value>"python"</value>
+<value>"Go"</value>
+
+</list>    
+</property>
+    <property name="subjectCode">
+    
+      
+<map>
+
+<entry key="java" value="321"></entry>
+<entry key="python" value="121"></entry>
+<entry key="Go" value="031"></entry>
+
+</map>    
+</property>
+    <property name="subjectMarks">
+    
+    
+<list>
+<value>"98"</value>
+<value>"96"</value>
+<value>"85"</value>
+
+</list>    
+</property>
+
+</bean>
+
+</beans>
