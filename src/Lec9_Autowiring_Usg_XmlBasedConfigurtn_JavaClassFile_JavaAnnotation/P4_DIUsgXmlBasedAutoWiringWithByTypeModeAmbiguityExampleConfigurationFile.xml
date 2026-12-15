@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!--
+    AUTOWIRING: byType MODE
+
+    1. Yahan autowire="byType" mode ka use kiya gaya hai.
+
+    2. byType mode mein Spring dependent Bean ki dependency
+       property ka data type check karke matching Bean search karta hai.
+
+    3. Student class mein address property ka type Address hai
+       aur subject property ka type Subject hai.
+
+    4. Lekin yahan Address type ke 2 Beans (address1 aur address2)
+       available hain.
+
+    5. Isliye Spring confuse ho jayega ki Student Bean ki address
+       property mein address1 inject kare ya address2.
+
+    6. Is situation ko Ambiguity kehte hain.
+
+    7. Multiple matching Beans available hone ke karan Spring
+       NoUniqueBeanDefinitionException throw kar sakta hai.
+-->
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_StudentBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+		id="studObj" autowire="byType">
+
+		<property name="name" value="vishal verma">
+		</property>
+
+		<property name="rollNo" value="66">
+		</property>
+
+		<!-- <property name="address" ref="address"> </property> Manual Dependency 
+			Injection: Yahan ref attribute ke through manually dependency inject karte 
+			hain. Autowiring use karne par iski requirement nahi hai. -->
+
+	</bean>
+	
+	
+
+<!--
+===================================================================================================
+
+    CREATING AMBIGUITY IN byType AUTOWIRING(2 BEANS AND 1 DEPENDENCY PROPERTY) 
+    
+===================================================================================================
+
+    1. Yahan same Address Bean class ke 2 objects (Beans) create kiye
+       gaye hain, jinka Bean name address1 aur address2 hai.
+
+    2. Student Bean class mein Address type ki sirf ek dependency
+       property (address) available hai.
+
+    3. byType mode mein Spring dependency property ke data type ke
+       according matching Bean search karta hai, Bean name ke according nahi.
+
+    4. Dono Beans same Address class ke hain, isliye Spring ko
+       address property ke liye 2 matching Beans milte hain.
+
+    5. Ab Spring decide nahi kar pata ki Student Bean ki address
+       property mein address1 Bean inject kare ya address2 Bean.
+
+    6. Isliye Spring Container mein Ambiguity create hoti hai aur
+       NoUniqueBeanDefinitionException throw ho sakta hai.
+
+-->
+
+<!--
+    FIRST ADDRESS BEAN:
+
+    1. Yahan Address Bean class ka first object create kiya gaya hai.
+    2. Is Bean ka name address1 rakha gaya hai.
+    3. Is Bean mein pincode, city aur houseNo properties ki values
+       configure ki gayi hain.
+-->
+
+<bean
+    class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+    name="address1" autowire-candidate="false"> <!--
+    Resolving Ambiguity using autowire-candidate attribute:
+
+    1. Yahan autowire-candidate="false" set kiya gaya hai.
+
+    2. Isse address1 Bean ko Spring automatic autowiring ke
+       liye candidate ke roop mein consider nahi karega.
+
+    3. Ab Spring ke paas address2 naam ka sirf ek matching
+       Address Bean available rahega.
+
+    4. Isliye byType autowiring mein ambiguity resolve ho jayegi.
+-->
+
+
+    <property name="pincode" value="400701">
+    </property>
+
+    <property name="city" value="Navi mumbai">
+    </property>
+
+    <property name="houseNo" value="008">
+    </property>
+
+</bean>
+
+
+<!--
+    SECOND ADDRESS BEAN:
+
+    1. Yahan same Address Bean class ka second object create kiya gaya hai.
+    2. Is Bean ka name address2 rakha gaya hai.
+    3. Is Bean ka data type bhi first Address Bean ke same hai.
+    4. Isliye byType mode mein Spring ko Address type ke 2 matching
+       Beans milte hain, jiske karan ambiguity create hoti hai.
+-->
+
+<bean
+    class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_AddressBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+    name="address2">
+
+    <property name="pincode" value="885320">
+    </property>
+
+    <property name="city" value="Ranchi">
+    </property>
+
+    <property name="houseNo" value="125">
+    </property>
+
+</bean>
+
+<!-- ==================================================================================== -->
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P2_SubjectBeanClassForDIUsgXmlBasedAutoWiringWithByNameMode"
+		id="subject">
+
+
+		<property name="subjectName">
+			<list>
+				<value>"java"</value>
+				<value>"python"</value>
+				<value>"Go"</value>
+
+			</list>
+		</property>
+		<property name="subjectCode">
+
+
+			<map>
+
+				<entry key="java" value="321"></entry>
+				<entry key="python" value="121"></entry>
+				<entry key="Go" value="031"></entry>
+
+			</map>
+		</property>
+		<property name="subjectMarks">
+
+
+			<list>
+				<value>"98"</value>
+				<value>"96"</value>
+				<value>"85"</value>
+
+			</list>
+		</property>
+
+	</bean>
+
+</beans>
