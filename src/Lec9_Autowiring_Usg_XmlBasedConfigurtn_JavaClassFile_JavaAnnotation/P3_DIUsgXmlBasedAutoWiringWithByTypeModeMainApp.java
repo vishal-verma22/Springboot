@@ -53,7 +53,63 @@ package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
  *         the available Bean's class type.
  *
  *         - It uses setter method DI internally.
- *         - Only one matching Bean of the required type should be available.
+ *         - byType → Bean ka type match karta hai. Multiple matching Beans hone par ambiguity ho sakti hai..
+          
+         NOTE: AMBIGUITY IN byType AUTOWIRING:
+ *
+ * 			CASE 1: ONE PROPERTY AND TWO MATCHING BEANS
+ *
+ * 			1. Maan lo Student Bean class mein Address type ki sirf ek property hai:
+ 			   private Address address;
+ *			2. Aur XML configuration file mein Address type ke 2 Beans define kiye hain:
+ *				<bean id="address1" class="Address"/>
+ *       		<bean id="address2" class="Address"/>
+ *
+ * 			3. Ab agar hum autowire="byType" use karte hain, toh Spring
+ *    		   address property ka data type check karega.
+ *
+ * 			4. Dono XML Beans ka type Address hai. Isliye Spring confuse ho jayega
+ *    		   ki address property mein address1 inject kare ya address2.
+ *
+ * 			5. Is situation mein Ambiguity Error aa sakta hai.
+ *
+ *
+ * 			CASE 2: TWO PROPERTIES AND TWO MATCHING BEANS
+ *
+ * 			1. Maan lo Student Bean class mein Address type ki 2 properties hain:
+ *
+ *       			private Address address1;
+ *       			private Address address2;
+ *
+ * 			2. Aur XML configuration file mein Address type ke 2 Beans define kiye hain:
+ *
+ *       		<bean id="address1" class="Address"/>
+ *       		<bean id="address2" class="Address"/>
+ *
+ * 			3. Ab agar hum autowire="byType" use karte hain, toh Spring
+ *    		   dono properties ka data type check karega.
+ *
+ * 			4. Dono properties ka type Address hai aur dono XML Beans ka
+ *             type bhi Address hai.
+ *
+ * 			5. Spring property ke naam ko Bean ID ke saath match nahi karta.
+ *    		   Isliye woh decide nahi kar sakta ki kaunsa Bean kis property
+ *    		   mein inject karna hai.
+ *
+ * 			6. Is situation mein bhi Ambiguity Error aa sakta hai.
+ *
+ *
+ * 			CONCLUSION:
+ *
+ * 				byType mein Spring dependency ka type match karta hai, Bean ka naam nahi.
+ * 				Isliye har dependency type ke liye ek hi matching Bean available
+ * 				hona chahiye.
+ *
+ * 				Agar multiple matching Beans available hain, toh Spring ko
+ * 				@Qualifier ya primary configuration jaise additional instructions
+ * 				dene pad sakte hain.
+ 
+
  *
  *    iv. constructor:
  *        Spring injects dependencies by matching constructor parameter
