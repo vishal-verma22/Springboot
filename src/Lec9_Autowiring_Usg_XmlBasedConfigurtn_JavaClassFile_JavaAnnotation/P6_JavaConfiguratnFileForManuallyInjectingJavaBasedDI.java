@@ -13,8 +13,7 @@ public class P6_JavaConfiguratnFileForManuallyInjectingJavaBasedDI {
 		P1_StudentBeanClassForXmlBasedManualDI stud1=new P1_StudentBeanClassForXmlBasedManualDI();
 		stud1.setName("Rahul");
 		stud1.setRollNo(66);
-		stud1.setAddress(creatingAddressObj1());
-		
+		stud1.setAddress(creatingAddressObj1()); // Manually injecting dependency using setter method.		
 		return stud1;
 	}
 	

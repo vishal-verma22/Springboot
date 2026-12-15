@@ -1,6 +1,8 @@
 
 package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
-/*
+/*NOTE:
+ * For bean class we used P1 ie  ->P1_AddressBeanClassForXmlBasedManualDI
+ * 						 	    ->P1_StudentBeanClassForXmlBasedManualDI
  * PS:
  *
  * Program to demonstrate manual Dependency Injection using Java-based
