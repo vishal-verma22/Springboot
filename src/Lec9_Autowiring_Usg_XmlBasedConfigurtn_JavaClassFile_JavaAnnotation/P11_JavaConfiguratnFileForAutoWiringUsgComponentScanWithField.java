@@ -7,7 +7,7 @@ import org.springframework.context.annotation.Configuration;
 
 @Configuration
 @ComponentScan("Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation")
-public class P11_JavaConfiguratnFileForAutoWiringUsgComponentScanWithConstructor {
+public class P11_JavaConfiguratnFileForAutoWiringUsgComponentScanWithField {
 
 
 }

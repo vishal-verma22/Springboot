@@ -50,16 +50,16 @@ package Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-public class P11_AutoWiringDIUsgComponentScanWithConstructorMainApp {
+public class P11_AutoWiringDIUsgComponentScanWithFieldMainApp {
 
 	public static void main(String args[]) {
 
-		ApplicationContext container = new AnnotationConfigApplicationContext(P11_JavaConfiguratnFileForAutoWiringUsgComponentScanWithConstructor.class);
+		ApplicationContext container = new AnnotationConfigApplicationContext(P11_JavaConfiguratnFileForAutoWiringUsgComponentScanWithField.class);
 	
 		
-		P11_StudentBeanClassForAutoWiringUsgComponentScanWithConstructor studObj1 = container
+		P11_StudentBeanClassForAutoWiringUsgComponentScanWithField studObj1 = container
 				.getBean("studObj",
-						P11_StudentBeanClassForAutoWiringUsgComponentScanWithConstructor.class);
+						P11_StudentBeanClassForAutoWiringUsgComponentScanWithField.class);
 
 		studObj1.display();
 

@@ -5,38 +5,38 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 // student bean class
+
 /*
  * NOTE:
  *
- * 1. Here, we have used Setter Method-based Dependency Injection using
- *    @Autowired annotation with Java-based configuration & Annotation.
+ * 1. Here, we have used Field-based Dependency Injection using
+ *    @Autowired annotation with Component Scanning.
  *
- * 2. Jab hum @Autowired annotation setter method par lagate hain,
- *    toh Spring setter method ke parameter ka data type check karta hai
- *    aur usi data type ka matching Bean (object) find karke inject kar deta hai.
+ * 2. @Component annotation ka use karke Student class ko
+ *    Spring Bean ke roop mein register kiya hai.
  *
- *    Example: Address parameter → Address type ka Bean.
+ * 3. @Value annotation ka use karke name aur rollNo properties
+ *    ki values directly inject ki hain.
  *
- *    NOTE: Ye XML-based Autowiring ke byType mode ke similar hai.
+ * 4. Yahan Student class ki address property par @Autowired
+ *    annotation use kiya hai.
  *
- * 3. Yahan Student class ke setAddress() setter method ke upar
- *    @Autowired annotation lagaya hai.
+ * 5. Spring address field ka data type check karta hai aur
+ *    matching Address Bean find karke directly field mein inject karta hai.
  *
- * 4. Spring matching Address Bean ko identify karke internally
- *    setAddress() setter method ko call karta hai aur dependency inject karta hai.
+ * 6. Field-based Dependency Injection mein Spring Reflection ka use
+ *    karke directly field mein dependency inject karta hai.
  *
- * 5. Setter Method-based Dependency Injection mein setter method required hai.
+ * 7. Isliye dependency injection ke liye setter method required nahi hai
+ *    aur Spring internally setter method call nahi karta.
  *
- * 6. Agar hum setAddress() setter method define nahi karte,
- *    toh Spring dependency inject nahi kar payega.
- *
- * 7. Setter method ke andar humne print statement add kiya hai
- *    taaki verify kar sakein ki Spring internally setter method call kar raha hai.
- *
+ * 8. @ComponentScan ke through Spring is class ko scan karke
+ *    Student Bean automatically create aur register karta hai.
  */
 
+
 @Component("studObj")
-public class P11_StudentBeanClassForAutoWiringUsgComponentScanWithConstructor {
+public class P11_StudentBeanClassForAutoWiringUsgComponentScanWithField {
 
 	@Value("Manisha")
 	private String name;
