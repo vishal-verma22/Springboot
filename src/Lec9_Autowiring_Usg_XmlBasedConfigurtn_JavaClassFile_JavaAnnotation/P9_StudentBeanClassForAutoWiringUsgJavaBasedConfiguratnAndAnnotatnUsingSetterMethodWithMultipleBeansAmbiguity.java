@@ -45,7 +45,7 @@ public class P9_StudentBeanClassForAutoWiringUsgJavaBasedConfiguratnAndAnnotatnU
 	private String name;
 	private int rollNo;
 
-	
+	  
 	private P8_AddressBeanClassForAutoWiringUsgJavaBasedConfiguratnAndAnnotatnUsingSetterDependencyInjection address;
 
 	public String getName() {
