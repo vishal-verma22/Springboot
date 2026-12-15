@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd"> <!-- bean definitions here -->
+
+<!--
+    context:annotation-config:
+
+    1. Yahan context:annotation-config tag ka use karke XML-based
+       configuration mein annotation-based dependency injection enable kiya hai.
+
+    2. Is tag ki help se Spring @Autowired, @Qualifier aur @Resource
+       jaise annotations ko process karne ke liye required
+       BeanPostProcessors register karta hai.
+
+    3. Isliye XML configuration ke saath @Autowired annotation ka
+       use karke dependency inject kar sakte hain.
+
+    NOTE:
+    Ye tag khud Beans create nahi karta aur na hi Component Scanning karta hai.
+    Beans ko XML mein <bean> tag ke through define karna padta hai.
+-->
+	<context:annotation-config></context:annotation-config>
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P8_StudentBeanClassForAutoWiringUsgJavaBasedConfiguratnAndAnnotatnUsgSetterMethdDependencyInjection"
+		id="studObj1">
+		<property name="name" value="sanika jadhav"></property>
+		<property name="rollNo" value="23"></property>
+	</bean>
+
+
+
+	<bean
+		class="Lec9_Autowiring_Usg_XmlBasedConfigurtn_JavaClassFile_JavaAnnotation.P8_AddressBeanClassForAutoWiringUsgJavaBasedConfiguratnAndAnnotatnUsingSetterDependencyInjection"
+		id="addObj1">
+
+
+		<property name="houseNo" value="325"></property>
+		<property name="city" value="Thane"></property>
+		<property name="pincode" value="40023"></property>
+
+	</bean>
+
+</beans>
