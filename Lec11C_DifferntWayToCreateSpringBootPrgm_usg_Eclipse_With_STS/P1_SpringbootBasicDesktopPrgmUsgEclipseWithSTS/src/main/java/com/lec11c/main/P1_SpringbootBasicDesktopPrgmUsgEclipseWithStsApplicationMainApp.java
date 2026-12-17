@@ -2,7 +2,7 @@ package com.lec11c.main;
 
 /*
 *
-* PS:
+* PS:-
 *
 * Program to create a basic Spring Boot Desktop application
 * using Eclipse IDE with Spring Tool Suite (STS),
