@@ -1,5 +1,11 @@
 package com.lec11B.main;
 
+
+/*
+ * PS:
+ * Program to  creating  a basic  Spring Boot web Application using Eclipse by
+ * manually providing Spring Boot dependency in pom.xml.
+ */
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
