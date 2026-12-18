@@ -1,5 +1,10 @@
 package com.p12.main;
 
+/*
+PS:
+Basic  Spring Boot program to demonstrate Bean Creation using Java-Based Configuration.
+Everything is same which we have done in Spring
+*/
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;
