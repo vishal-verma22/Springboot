@@ -8,6 +8,7 @@ import org.springframework.context.annotation.Configuration;
 import com.p12.beans.P1_StudentBeanClassForBeanCreatnUsgJavaConfigutn;
 
 @Configuration
+
 public class P1_SpringConfigurationFile {
 
 	@Bean("studObj1")
