@@ -633,14 +633,14 @@ import com.p12.resource.P1_SpringConfigurationFile;
 // kyunki humne Spring Boot ke default package structure
 // convention ko follow nahi kiya hai.
 
-public class P1_SpringbootBeanCreatnPrgmUsgJavaConfigurationWithoutSpringBootPackageStructreApplication {
+public class P1_SpringbootBeanCreatnPrgmUsgJavaConfigurationWithoutFollowingSpringBootPackageStructreApplication {
 
 	public static void main(String[] args) {
 
 		// Spring Boot Application ko start karna aur Container create karna
 
 		ApplicationContext container = SpringApplication.run(
-				P1_SpringbootBeanCreatnPrgmUsgJavaConfigurationWithoutSpringBootPackageStructreApplication.class, args);
+				P1_SpringbootBeanCreatnPrgmUsgJavaConfigurationWithoutFollowingSpringBootPackageStructreApplication.class, args);
 
 		// Is tarah bhi Java-Based Configuration class ko use karke
 		// Spring Container create kar sakte hain, lekin ye Spring Framework
