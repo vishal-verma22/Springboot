@@ -5,6 +5,9 @@ PS:
 
     Develop a Spring Boot program to demonstrate Bean
     creation using XML-based configuration
+
+NOTE:
+  Xml based configuration is not recommended in springboot
 */
 /*
 =====================================================================
