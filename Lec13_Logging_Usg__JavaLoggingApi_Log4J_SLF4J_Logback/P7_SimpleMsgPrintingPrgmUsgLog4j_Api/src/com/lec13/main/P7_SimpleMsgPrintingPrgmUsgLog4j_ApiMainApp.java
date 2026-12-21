@@ -6,9 +6,29 @@ package com.lec13.main;
 ============================================================
 PS:
 Write a Java program to demonstrate the use of Log4j 2 
-API without providing Log4j configuration file
-============================================================
+API without providing Log4j configuration file 
+===============================================================
+NOTE:
 
+=> Log4j 2 mein agar Configuration File provide nahi karte,
+   toh Log4j Default Configuration use karta hai.
+
+=> Default Configuration mein ERROR level aur usse higher
+   severity ke messages hi console par display hote hain.
+
+=> ERROR level se lower severity ke messages default mein
+   display nahi hote.
+
+=> Default Configuration mein:
+
+   FATAL  -> Print hoga
+   ERROR  -> Print hoga
+   WARN   -> Print nahi hoga
+   INFO   -> Print nahi hoga
+   DEBUG  -> Print nahi hoga
+   TRACE  -> Print nahi hoga
+
+========================================================================================
 
 1. WHAT IS LOG4J 2?
 
