@@ -10,9 +10,10 @@ import java.util.logging.SimpleFormatter;
 /*
 
  * PS:
- * 	Program to demonstrate Logging API using Java Logging API,
- * 	i.e., Logger class of java.util.logging package, with the
- * 	use of setLevel() method to set the logging level.
+ * Program to demonstrate Logging API using Java Logging API,
+ * i.e., Logger, FileHandler and SimpleFormatter classes of
+ * java.util.logging package, to store log messages in a file
+ * in readable format with the use of setLevel() method.
  
  *
  * ============================================================
