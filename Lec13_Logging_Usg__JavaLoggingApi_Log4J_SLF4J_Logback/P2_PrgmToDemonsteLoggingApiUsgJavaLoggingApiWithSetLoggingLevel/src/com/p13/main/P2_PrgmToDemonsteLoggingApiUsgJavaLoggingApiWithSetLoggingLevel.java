@@ -323,7 +323,6 @@ public class P2_PrgmToDemonsteLoggingApiUsgJavaLoggingApiWithSetLoggingLevel {
          */
         logger.setLevel(Level.WARNING);
        
-        logger.setLevel(Level.WARNING);  
 
         logger.log(Level.SEVERE, "Server is not responding");
 
