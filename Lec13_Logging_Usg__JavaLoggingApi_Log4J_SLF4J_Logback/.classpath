@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="P1_PrgmToDemonsteLoggingApiUsgJavaLoggingApi/src"/>
+	<classpathentry kind="src" path="P2_PrgmToDemonsteLoggingApiUsgJavaLoggingApiWithSetLoggingLevel/src"/>
+	<classpathentry kind="src" path="P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevel/src"/>
+	<classpathentry kind="src" path="P4_PrgmToDisplyLogInFileWithReadableFormatUsgJavaLoggingApiAndSimpleFormatter/src"/>
+	<classpathentry kind="output" path="P1_PrgmToDemonsteLoggingApiUsgJavaLoggingApi/bin"/>
+</classpath>

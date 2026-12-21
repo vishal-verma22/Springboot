@@ -1,15 +1,16 @@
 
 package com.p13.main;
 
+import java.io.IOException;
+import java.util.logging.FileHandler;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /*
-
  * PS:
- * 	Program to demonstrate Logging API using Java Logging API,
- * 	i.e., Logger class of java.util.logging package, with the
- * 	use of setLevel() method to set the logging level.
+ * Program to demonstrate Logging API using Java Logging API,
+ * i.e., Logger and FileHandler classes of java.util.logging package,
+ * to store log messages in a file in xml format
  
  *
  * ============================================================
@@ -296,13 +297,17 @@ import java.util.logging.Logger;
 
 public class P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws IOException {
 
         System.out.println("-----------------Application started----------------");
+        
+        FileHandler  file=new FileHandler("D:\\SpringBoot\\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\\P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevel\\P3_Logging.log");
+        
 
         Logger logger = Logger.getLogger(
                 P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp.class.getName());
 
+        logger.addHandler(file);
         /*
          * Setting Logger Level:
          *
@@ -322,8 +327,7 @@ public class P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp
          * print honge, lekin INFO, CONFIG, FINE etc. print nahi honge.
          */
         logger.setLevel(Level.WARNING);
-       
-        logger.setLevel(Level.WARNING);  
+      
 
         logger.log(Level.SEVERE, "Server is not responding");
 

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-12-21T05:32:15.706597600Z</date>
+  <millis>1797831135706</millis>
+  <nanos>597600</nanos>
+  <sequence>0</sequence>
+  <logger>com.p13.main.P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp</logger>
+  <level>SEVERE</level>
+  <class>com.p13.main.P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Server is not responding</message>
+</record>
+<record>
+  <date>2026-12-21T05:32:15.767463100Z</date>
+  <millis>1797831135767</millis>
+  <nanos>463100</nanos>
+  <sequence>1</sequence>
+  <logger>com.p13.main.P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp</logger>
+  <level>WARNING</level>
+  <class>com.p13.main.P3_PrgmToDisplyLogInFileUsgJavaLoggingApiWithSetLoggingLevelMainApp</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>3 Invalid login attempts</message>
+</record>
+</log>
