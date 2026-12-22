@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <!--
-	Configuration in console using  XML file
+	Configuration in File using  XML file
 -->
 
 <Configuration >
@@ -10,16 +10,19 @@
 		<Loggers>
 
 			<Root level="INFO">
-				<AppenderRef ref="STDOUT" />
+				<AppenderRef ref="file" />
 			</Root>
 		</Loggers>
 
 
 	<Appenders>
-		<Console name="STDOUT">
+	
+		
+		
+		<File name="file" fileName="D:/SpringBoot/Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback/P10a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormating/log4jDebug.log" >
 			<PatternLayout
 				pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n" />
-		</Console>
+		</File>
 	</Appenders>
 
 </Configuration>

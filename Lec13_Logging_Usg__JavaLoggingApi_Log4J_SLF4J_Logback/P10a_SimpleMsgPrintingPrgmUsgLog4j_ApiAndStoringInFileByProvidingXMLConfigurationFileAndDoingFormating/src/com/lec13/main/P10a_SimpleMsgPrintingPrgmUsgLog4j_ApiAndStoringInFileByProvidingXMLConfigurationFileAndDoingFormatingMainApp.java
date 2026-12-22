@@ -1,11 +1,11 @@
 
 package com.lec13.main;
 
-/*
+/*NOTE LOG4j is mostly uses in Industy
 =====================================================================
 PS:
 Write a Java program to demonstrate the use of Log4j 2 
-API by providing Log4j XML configuration file(configuration.xml) 
+API  & storing in a file by providing Log4j XML configuration file(configuration.xml) 
 ===============================================================
 
 NOTE:
@@ -677,12 +677,12 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.core.config.Configurator;
 
-public class P10_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp {
+public class P10a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp {
 
     public static void main(String[] args) {
     	Configurator.initialize(null, "classpath:com/lec13/resource/configuration.xml");        // Logger object create karna
         Logger logger = LogManager.getLogger(
-                P10_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp.class);
+                P10a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp.class);
 
         System.out.println("Application started");
         // Different logging levels use karna

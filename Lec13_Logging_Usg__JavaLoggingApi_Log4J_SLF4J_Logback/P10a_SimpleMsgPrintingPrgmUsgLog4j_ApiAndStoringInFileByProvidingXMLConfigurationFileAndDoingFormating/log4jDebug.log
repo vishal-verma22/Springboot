@@ -1,0 +1,3 @@
+09:43:58.001 [main] FATAL com.lec13.main.P10a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp - Server not responding
+09:43:58.002 [main] WARN  com.lec13.main.P10a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp - Jdbc not working
+09:43:58.002 [main] INFO  com.lec13.main.P10a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingXMLConfigurationFileAndDoingFormatingMainApp - Please check database
