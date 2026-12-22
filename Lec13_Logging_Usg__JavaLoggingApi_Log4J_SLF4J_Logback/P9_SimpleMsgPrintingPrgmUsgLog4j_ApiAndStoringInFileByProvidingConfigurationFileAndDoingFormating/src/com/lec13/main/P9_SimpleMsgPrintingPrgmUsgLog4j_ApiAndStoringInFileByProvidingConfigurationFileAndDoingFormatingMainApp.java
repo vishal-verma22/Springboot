@@ -6,7 +6,11 @@ package com.lec13.main;
 ============================================================
 PS:
 Write a Java program to demonstrate the use of Log4j 2 
-API & Storing in File by providing Log4j configuration file(configuration.properties) 
+API & Storing in File by providing Log4j configuration file(configuration.properties)
+
+=>In this program we storing the info in file as well as displaying in console
+  If we want that we only store info in file then remove the console configuration 
+  from configuration.properties file 
 ===============================================================
 
 NOTE:
