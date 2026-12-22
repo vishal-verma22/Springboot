@@ -681,12 +681,12 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.core.config.Configurator;
 
-public class P9_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingConfigurationFileAndDoingFormatingMainApp {
+public class P9a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileInHTMLFormatByProvidingConfigurationFileAndDoingFormatingMainApp {
 
     public static void main(String[] args) {
     	Configurator.initialize(null, "classpath:com/lec13/resource/configuration.properties");        // Logger object create karna
         Logger logger = LogManager.getLogger(
-                P9_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileByProvidingConfigurationFileAndDoingFormatingMainApp.class);
+                P9a_SimpleMsgPrintingPrgmUsgLog4j_ApiAndStoringInFileInHTMLFormatByProvidingConfigurationFileAndDoingFormatingMainApp.class);
 
         System.out.println("Application started");
         // Different logging levels use karna
