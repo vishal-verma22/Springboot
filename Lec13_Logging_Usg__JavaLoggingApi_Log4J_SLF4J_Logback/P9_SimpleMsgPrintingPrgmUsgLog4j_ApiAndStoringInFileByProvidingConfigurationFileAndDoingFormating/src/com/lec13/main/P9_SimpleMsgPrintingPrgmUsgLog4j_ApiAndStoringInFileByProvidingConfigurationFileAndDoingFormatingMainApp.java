@@ -10,7 +10,7 @@ API & Storing in File by providing Log4j configuration file(configuration.proper
 
 =>In this program we storing the info in file as well as displaying in console
   If we want that we only store info in file then remove the console configuration 
-  from configuration.properties file 
+  from configuration.properties file.
 ===============================================================
 
 NOTE:
