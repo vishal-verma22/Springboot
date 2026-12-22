@@ -8,6 +8,7 @@ PS:
 Write a Java program to demonstrate the use of Log4j 2 
 API by providing Log4j configuration file(configuration.properties) 
 ===============================================================
+
 NOTE:
  Log4j version ke according configuration syntax aur supported features 
  vary krte he.
