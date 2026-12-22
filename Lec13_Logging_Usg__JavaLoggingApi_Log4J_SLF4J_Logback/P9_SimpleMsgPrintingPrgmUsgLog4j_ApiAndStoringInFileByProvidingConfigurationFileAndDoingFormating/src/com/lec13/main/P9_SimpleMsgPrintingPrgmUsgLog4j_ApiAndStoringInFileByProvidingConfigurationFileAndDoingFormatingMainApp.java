@@ -6,7 +6,7 @@ package com.lec13.main;
 ============================================================
 PS:
 Write a Java program to demonstrate the use of Log4j 2 
-API by providing Log4j configuration file(configuration.properties) 
+API & Storing in File by providing Log4j configuration file(configuration.properties) 
 ===============================================================
 
 NOTE:
