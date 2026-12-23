@@ -11,20 +11,7 @@ by providing a configuration file(JavaLoginApiConfiguration.properties)
 ============================================================
 */
 
-import java.io.FileInputStream;
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.util.logging.ConsoleHandler;
-import java.util.logging.LogManager;
-
 /*
-============================================================
-PS:
-============================================================
-
-Program to demonstrate the use of SLF4J with Java Logging API.
-
 NOTE:
 	=> We can use Java Logging API with SLF4J without changing the application code.
 	=> We only need to add the required JAR files to connect SLF4J with Java Logging API.
@@ -85,6 +72,14 @@ SLF4J WITH JAVA LOGGING API:
 
 ============================================================
 */
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.util.logging.ConsoleHandler;
+import java.util.logging.LogManager;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.slf4j.Marker;
