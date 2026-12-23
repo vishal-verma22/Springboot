@@ -1,4 +1,5 @@
 package com.lec13.slf4j.p11;
+
 /*
 ============================================================
 PS:
@@ -7,7 +8,9 @@ PS:
 Program to demonstrate the use of SLF4J for generating
 log messages .
 
-
+NOTE:
+	By default, it prints log messages from `INFO` level and higher level (`WARN` and `ERROR`) from it.
+	DEBUG and TRACE messages are not printed.
 ============================================================
 THEORY: SLF4J
 ============================================================
@@ -224,15 +227,21 @@ import org.slf4j.LoggerFactory;
 public class P11_SimplePrgmUsgSLF4J_MainApp {
 
 	public static void main(String[] args) {
-		
-		// LoggerFactory ka getLogger() method current class ke liye Logger object provide karta hai.
+
+		// LoggerFactory ka getLogger() method current class ke liye Logger object
+		// provide karta hai.
 		Logger logger = LoggerFactory.getLogger(P11_SimplePrgmUsgSLF4J_MainApp.class);
 
+		System.out.println("Application started");
+		
 		logger.info("Application started successfully.");
 		logger.debug("Debugging application execution.");
 		logger.error("An error occurred while processing the request.");
 		logger.trace("Entering the main method.");
 		logger.warn("This is a warning message. Please check the application.");
+
+		System.out.println("Application finished");
+
 		
 	}
 
