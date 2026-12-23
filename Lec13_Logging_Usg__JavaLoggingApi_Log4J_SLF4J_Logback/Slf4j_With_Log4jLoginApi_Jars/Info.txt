@@ -1,0 +1,6 @@
+// Required JAR Files to use SLF4J with Log4j 2:
+
+// 1. slf4j-api – Provides SLF4J classes and interfaces.
+// 2. log4j-api – Provides Log4j 2 API classes and interfaces.
+// 3. log4j-core – Performs the actual logging operations.
+// 4. log4j-slf4j-impl – Connects SLF4J with Log4j 2 (SLF4J 1.7.x).
