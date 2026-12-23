@@ -1,5 +1,21 @@
 package com.lec13.slf4j.p13;
 
+/*
+============================================================
+PS:
+============================================================
+
+Program to demonstrate the use of SLF4J with Log4j 2
+by providing a configuration file and dsiplaying in console .
+
+NOTE:
+    => We can use SLF4J with Log4j 2 without changing the application code.
+    => We only need to change the configuration file to control the logging behaviour.
+
+
+============================================================
+*/
+
 import org.apache.logging.log4j.core.config.Configurator;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
