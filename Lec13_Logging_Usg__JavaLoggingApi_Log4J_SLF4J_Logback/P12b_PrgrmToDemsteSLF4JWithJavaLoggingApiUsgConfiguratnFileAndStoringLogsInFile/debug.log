@@ -8,3 +8,9 @@ Dec 24, 2026 12:33:03 AM com.lec13.slf4j.p11.P12b_PrgrmToDemsteSLF4JWithJavaLogg
 SEVERE: -An error occurred while processing the request.
 Dec 24, 2026 12:33:03 AM com.lec13.slf4j.p11.P12b_PrgrmToDemsteSLF4JWithJavaLoggingApiUsgConfiguratnFileAndStoringLogsInFile_MainApp main
 WARNING: =>This is a warning message. Please check the application.
+Dec 24, 2026 1:09:07 AM com.lec13.slf4j.p11.P12b_PrgrmToDemsteSLF4JWithJavaLoggingApiUsgConfiguratnFileAndStoringLogsInFile_MainApp main
+INFO: Application started successfully.
+Dec 24, 2026 1:09:07 AM com.lec13.slf4j.p11.P12b_PrgrmToDemsteSLF4JWithJavaLoggingApiUsgConfiguratnFileAndStoringLogsInFile_MainApp main
+SEVERE: -An error occurred while processing the request.
+Dec 24, 2026 1:09:07 AM com.lec13.slf4j.p11.P12b_PrgrmToDemsteSLF4JWithJavaLoggingApiUsgConfiguratnFileAndStoringLogsInFile_MainApp main
+WARNING: =>This is a warning message. Please check the application.
