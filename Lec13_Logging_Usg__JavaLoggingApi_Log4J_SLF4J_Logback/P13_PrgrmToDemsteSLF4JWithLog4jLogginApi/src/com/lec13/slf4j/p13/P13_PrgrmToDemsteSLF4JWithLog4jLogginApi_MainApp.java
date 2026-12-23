@@ -10,7 +10,8 @@ by providing a configuration file and dsiplaying in console .
 
 NOTE:
     => We can use SLF4J with Log4j 2 without changing the application code.
-    => We only need to change the configuration file to control the logging behaviour.
+    => We need to add the required JAR files (dependencies) to connect SLF4J with Log4j 2.
+      & We only need to change the configuration file to control the logging behaviour.
 
 
 ============================================================
