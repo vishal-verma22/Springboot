@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-12-23T18:17:47.767763300Z</date>
+  <millis>1798049867767</millis>
+  <nanos>763300</nanos>
+  <sequence>0</sequence>
+  <logger>com.lec13.slf4j.p11.P12a_PrgrmToDemsteSLF4JWithJavaLoggingApiByProvidingConfiguratnFileInJavaLogginApi_MainApp</logger>
+  <level>SEVERE</level>
+  <class>com.lec13.slf4j.p11.P12a_PrgrmToDemsteSLF4JWithJavaLoggingApiByProvidingConfiguratnFileInJavaLogginApi_MainApp</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>-An error occurred while processing the request.</message>
+</record>
+<record>
+  <date>2026-12-23T18:17:47.776816900Z</date>
+  <millis>1798049867776</millis>
+  <nanos>816900</nanos>
+  <sequence>1</sequence>
+  <logger>com.lec13.slf4j.p11.P12a_PrgrmToDemsteSLF4JWithJavaLoggingApiByProvidingConfiguratnFileInJavaLogginApi_MainApp</logger>
+  <level>WARNING</level>
+  <class>com.lec13.slf4j.p11.P12a_PrgrmToDemsteSLF4JWithJavaLoggingApiByProvidingConfiguratnFileInJavaLogginApi_MainApp</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>=&gt;This is a warning message. Please check the application.</message>
+</record>
+</log>
