@@ -1,5 +1,16 @@
 package com.lec13.slf4j.p11;
 
+/*
+============================================================
+PS:
+============================================================
+
+Program to demonstrate the use of SLF4J with Java Logging API
+by providing a configuration file(JavaLoginApiConfiguration.properties) 
+& displaying in console.
+============================================================
+*/
+
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
