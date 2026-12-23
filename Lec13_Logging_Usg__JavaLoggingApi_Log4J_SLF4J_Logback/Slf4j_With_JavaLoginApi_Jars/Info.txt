@@ -1,0 +1,3 @@
+// Required JAR Files to use SLF4J with Java Logging API (JUL):
+// 1. slf4j-api – Provides SLF4J classes and interfaces.
+// 2. slf4j-jdk14 – Connects SLF4J with Java Logging API (JUL).
