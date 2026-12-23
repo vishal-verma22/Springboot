@@ -6,5 +6,7 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="D:/SpringBoot/Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback/Slf4j_Jars/slf4j-api-2.0.20.jar"/>
+	<classpathentry kind="lib" path="D:/SpringBoot/Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback/Slf4j_Jars/slf4j-simple-2.0.18.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
