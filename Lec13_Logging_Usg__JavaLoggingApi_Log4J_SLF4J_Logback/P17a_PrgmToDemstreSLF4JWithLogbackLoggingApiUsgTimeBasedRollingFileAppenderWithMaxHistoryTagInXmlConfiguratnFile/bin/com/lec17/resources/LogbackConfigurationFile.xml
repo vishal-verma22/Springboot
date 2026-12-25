@@ -1,0 +1,37 @@
+<configuration>
+
+	<root level="WARN">
+		<appender-ref ref="file" />
+	</root>
+
+	<appender name="file"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			
+		
+			<!-- New log file kab generate hogi, ye TimeBasedRollingPolicy mein
+			%d{} ke andar diye 
+			gaye sabse chhote time unit par depend karta hai. -->
+			<!-- Example: dd-MM-yyyy-hh-mm-ss mein ss (seconds) sabse chhota
+			time unit hai,
+		 isliye log file har second rotate hogi. -->
+
+			<fileNamePattern>DebugFile-%d{dd-MM-yyyy}.log</fileNamePattern>
+			<!-- maxHistory define karta hai ki purani log files kitne time tak store rahengi. -->
+			<!-- Yaha maxHistory 30 hai, iska matlab 30 days se purani log files automatically delete ho jayengi. -->
+		<maxHistory>30</maxHistory>
+
+		</rollingPolicy>
+		<encoder>
+
+			<!-- Log messages ka format define karega -->
+			<pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}] %m - [%logger{36}]
+				[%thread]%n</pattern>
+
+		</encoder>
+
+	</appender>
+
+</configuration>
