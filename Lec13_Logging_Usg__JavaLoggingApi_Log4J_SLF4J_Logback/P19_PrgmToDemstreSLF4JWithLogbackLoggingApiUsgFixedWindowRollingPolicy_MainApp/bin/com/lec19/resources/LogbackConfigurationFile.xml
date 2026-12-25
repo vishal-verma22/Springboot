@@ -1,0 +1,51 @@
+<configuration>
+
+    <!-- Root Logger: WARN and ERROR messages allow karega. -->
+    <root level="WARN">
+        <appender-ref ref="file" />
+    </root>
+
+    <!-- RollingFileAppender: Log messages ko file mein store karega
+         aur rollover hone par old log files ko archive karega. -->
+    <appender name="file"
+        class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <!-- Current active log file ka naam define karega. -->
+        <file>Application.log</file>
+
+        <!-- FixedWindowRollingPolicy: Archived log files ko
+             fixed index number ke according manage karega. -->
+        <rollingPolicy
+            class="ch.qos.logback.core.rolling.FixedWindowRollingPolicy">
+
+            <!-- Archived log files ka naming pattern define karega. -->
+            <!-- %i: Har archived log file ko index number dega. -->
+            <fileNamePattern>DebugFile.%i.log.zip</fileNamePattern>
+
+            <!-- Minimum index number define karega. -->
+            <minIndex>1</minIndex>
+
+            <!-- Maximum 3 archived log files maintain karega. -->
+            <maxIndex>3</maxIndex>
+
+        </rollingPolicy>
+
+        <!-- SizeBasedTriggeringPolicy: Active log file ki size ke
+             basis par rollover trigger karega. -->
+        <triggeringPolicy
+            class="ch.qos.logback.core.rolling.SizeBasedTriggeringPolicy">
+
+            <!-- Jab active log file 1MB reach karegi,
+                 tab rollover trigger hoga. -->
+            <maxFileSize>1KB</maxFileSize>
+
+        </triggeringPolicy>
+
+        <encoder>
+            <!-- Log messages ka format define karega. -->
+            <pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}] %m - [%logger{36}] [%thread]%n</pattern>
+        </encoder>
+
+    </appender>
+
+</configuration>
