@@ -1,0 +1,39 @@
+<configuration>
+
+	<root level="WARN">
+		<appender-ref ref="file" />
+	</root>
+
+	<appender name="file"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+
+		<!-- SizeAndTimeBasedRollingPolicy: Log file ko date aur size ke basis
+		par rotate karega. -->
+
+		<!-- %d: Har new date ke liye new log file generate karega. -->
+		<!-- %i: Same date mein multiple log files ko index number dega. -->
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+
+			<!-- %d: Har new date ke liye new log file generate karega. -->
+			<!-- %i: Same date mein multiple log files ko index number dega. -->
+			<fileNamePattern>mylog-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+			<!-- maxFileSize: Ek log file ki maximum size define karega. -->
+
+			<maxFileSize>1kb</maxFileSize>
+
+
+		</rollingPolicy>
+		<encoder>
+
+			<!-- Log messages ka format define karega -->
+			<pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}] %m - [%logger{36}]
+				[%thread]%n</pattern>
+
+		</encoder>
+
+	</appender>
+
+</configuration>
