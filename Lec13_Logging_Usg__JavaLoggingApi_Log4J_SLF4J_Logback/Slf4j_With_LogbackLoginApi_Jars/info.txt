@@ -1,0 +1,5 @@
+// Required JAR Files to use SLF4J with Logback:-
+
+ 1. slf4j-api – Provides SLF4J classes and interfaces.
+ 2. logback-classic – Provides Logback implementation and connects SLF4J with Logback.
+3. logback-core – Provides core logging functionality required by Logback.
