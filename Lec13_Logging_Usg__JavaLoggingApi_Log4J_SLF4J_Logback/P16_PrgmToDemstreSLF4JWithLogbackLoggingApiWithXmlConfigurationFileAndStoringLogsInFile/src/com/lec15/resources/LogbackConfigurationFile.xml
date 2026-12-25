@@ -1,21 +1,25 @@
  
 <configuration>
 
-    <!-- Root Logger: DEBUG level and above messages allow karega -->
+    <!-- Root Logger: WARN and ERROR messages allow karega -->
     <root level="WARN">
         <appender-ref ref="file" />
     </root>
 
-    <!-- ConsoleAppender: Logs ko console par display karega -->
+    <!-- FileAppender: Log messages ko file mein store karega -->
     <appender name="file" class="ch.qos.logback.core.FileAppender">
-     <file>Debug.log</file>
+
+        <!-- Log file ka naam -->
+        <file>Debug.log</file>
+
+        <!-- Existing file mein naye logs append karega -->
+        <append>true</append>
 
         <encoder>
 
-            
-            <pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}]  %m - [%logger{36}][%thread]  -sg%n</pattern>
+            <!-- Log messages ka format define karega -->
+            <pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}] %m - [%logger{36}] [%thread]%n</pattern>
 
-          
         </encoder>
 
     </appender>
