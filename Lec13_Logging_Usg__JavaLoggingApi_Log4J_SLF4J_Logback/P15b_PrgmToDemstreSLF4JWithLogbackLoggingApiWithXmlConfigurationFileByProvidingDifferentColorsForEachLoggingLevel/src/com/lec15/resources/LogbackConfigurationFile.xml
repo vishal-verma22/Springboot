@@ -1,0 +1,34 @@
+ 
+<configuration>
+
+    <!-- Root Logger: DEBUG level and above messages allow karega -->
+    <root level="WARN">
+        <appender-ref ref="STDOUT" />
+    </root>
+
+    <!-- ConsoleAppender: Logs ko console par display karega -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+
+        <encoder>
+
+            <!-- Log Pattern flexible hai: full form ya short form use kar sakte hain -->
+            <!-- Colors bhi provide kar sakte hain -->
+
+            <!-- WAY 1: Full conversion words with red logging level -->
+            <!--
+            <pattern>[%d{dd-MM-yyyy HH:mm:ss.SSS}] [%thread] [%red(%-5level)] [%logger{36}] - %msg%n</pattern>
+            -->
+
+            <!-- WAY 2: Short conversion words with different colors -->
+            <!-- %yellow() = Yellow color -->
+            <!-- %highlight() = Logging level ke according automatic color -->
+            <!-- %red() = Red color -->
+            <!-- %t = Thread, %p = Level, %lo = Logger, %m = Message -->
+
+            <pattern>[%yellow(%d{dd-MM-yyyy HH:mm:ss.SSS})] [%highlight(%t)] [%highlight(%-5p)] [%lo{36}] - [%red(%m)]%n</pattern>
+
+        </encoder>
+
+    </appender>
+
+</configuration>
