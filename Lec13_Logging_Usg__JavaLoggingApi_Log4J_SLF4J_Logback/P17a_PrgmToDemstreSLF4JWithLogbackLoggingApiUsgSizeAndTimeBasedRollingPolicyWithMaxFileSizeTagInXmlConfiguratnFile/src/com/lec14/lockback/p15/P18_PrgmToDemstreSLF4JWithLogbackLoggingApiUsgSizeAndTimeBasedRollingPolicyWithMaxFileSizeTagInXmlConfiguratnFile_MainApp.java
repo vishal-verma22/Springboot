@@ -1,18 +1,19 @@
 
 package com.lec14.lockback.p15;
-
 /*
-===============================================
+========================================================
 PS:
-
 
 	Program to demonstrate logging using SLF4J with Logback
 	Logging API by loading an external XML configuration file
-	and storing log messages in time-based rolling log files.
+
+	and storing log messages in size and time-based rolling log files.
 
 	In this program, we are generating a new log file on every new date
-	and using the maxHistory attribute to keep log files for a
-	specified number of days and automatically delete older files.
+	and using the maxFileSize tag to set the maximum size of each log file.
+
+	When the log file reaches the specified size, a new log file is generated
+	with an incremented index number.
 
 
 NOTE:
