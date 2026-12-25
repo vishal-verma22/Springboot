@@ -1,0 +1,23 @@
+ 
+<configuration>
+
+    <!-- Root Logger: DEBUG level and above messages allow karega -->
+    <root level="WARN">
+        <appender-ref ref="file" />
+    </root>
+
+    <!-- ConsoleAppender: Logs ko console par display karega -->
+    <appender name="file" class="ch.qos.logback.core.FileAppender">
+     <file>Debug.log</file>
+
+        <encoder>
+
+            
+            <pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}]  %m - [%logger{36}][%thread]  -sg%n</pattern>
+
+          
+        </encoder>
+
+    </appender>
+
+</configuration>

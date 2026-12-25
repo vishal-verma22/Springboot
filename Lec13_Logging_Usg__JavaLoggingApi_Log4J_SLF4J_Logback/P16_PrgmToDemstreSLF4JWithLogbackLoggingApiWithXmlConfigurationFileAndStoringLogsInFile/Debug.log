@@ -1,0 +1,4 @@
+[25-12-2026 21:35:14.338] [main] [WARN ] [c.l.l.p.P16_PrgmToDemstreSLF4JWithLogbackLoggingApiWithXmlConfigurationFileAndStoringLogsInFile_MainApp] - This is a warning message
+[25-12-2026 21:35:14.340] [main] [ERROR] [c.l.l.p.P16_PrgmToDemstreSLF4JWithLogbackLoggingApiWithXmlConfigurationFileAndStoringLogsInFile_MainApp] - Error detected
+[WARN ] [25-12-2026 21:35:55.270]  This is a warning message - [c.l.l.p.P16_PrgmToDemstreSLF4JWithLogbackLoggingApiWithXmlConfigurationFileAndStoringLogsInFile_MainApp][main]  -sg
+[ERROR] [25-12-2026 21:35:55.272]  Error detected - [c.l.l.p.P16_PrgmToDemstreSLF4JWithLogbackLoggingApiWithXmlConfigurationFileAndStoringLogsInFile_MainApp][main]  -sg
