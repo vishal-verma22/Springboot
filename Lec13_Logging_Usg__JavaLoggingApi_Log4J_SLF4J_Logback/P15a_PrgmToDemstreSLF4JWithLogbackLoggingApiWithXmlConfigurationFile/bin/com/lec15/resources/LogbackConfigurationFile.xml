@@ -1,0 +1,28 @@
+<configuration>
+
+	<root level="DEBUG">
+		<appender-ref ref="STDOUT" />
+	</root>
+
+	<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+		<!-- encoders are assigned the type
+         ch.qos.logback.classic.encoder.PatternLayoutEncoder by default -->
+		<encoder>
+		<!--Its called flexible beacuse we can print name in different way like-->
+		
+		<!-- way-1 
+			<pattern>[%d{dd -mm-yyyy HH:mm:ss.SSS}] [%thread] [%-5level] [%logger{36}] -
+				%msg%n</pattern>
+				
+				-->
+				
+					<!-- way-2 everything in short form like for msg we just write m 	-->
+			<pattern>[%d{dd -mm-yyyy HH:mm:ss.SSS}] [%t] [%-5p] [%lo{36}] -
+				%m%n</pattern>
+				
+			
+		</encoder>
+	</appender>
+
+
+</configuration>
