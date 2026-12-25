@@ -1,0 +1,37 @@
+<configuration>
+
+	<!-- Root Logger: WARN and ERROR messages allow karega -->
+	<root level="WARN">
+		<appender-ref ref="file" />
+	</root>
+
+	<!-- FileAppender: Log messages ko file mein store karega -->
+	<appender name="file"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<!-- rollover daily -->
+			<!--<fileNamePattern>Debuglog-%d{dd-MM-yyyy}.log</fileNamePattern>-->
+			<!-- New log file kab generate hogi, ye TimeBasedRollingPolicy mein
+			%d{} ke andar diye 
+			gaye sabse chhote time unit par depend karta hai. -->
+			<!-- Example: dd-MM-yyyy-hh-mm-ss mein ss (seconds) sabse chhota
+			time unit hai,
+		 isliye log file har second rotate hogi. -->
+
+			<fileNamePattern>DebugFile-%d{dd-MM-yyyy-hh-mm-ss}.log</fileNamePattern>
+
+
+		</rollingPolicy>
+		<encoder>
+
+			<!-- Log messages ka format define karega -->
+			<pattern>[%-5level] [%d{dd-MM-yyyy HH:mm:ss.SSS}] %m - [%logger{36}]
+				[%thread]%n</pattern>
+
+		</encoder>
+
+	</appender>
+
+</configuration>
