@@ -8,12 +8,17 @@ package com.p20.main;
  * console and file output.
  
 Note:
+  
  application.properties file is already provided by Spring Boot
  in the src/main/resources folder.
  We do not need to create it manually if it already exists.
  We just need to modify the existing file as required.
  
  
+ * application.properties is generally used for simple configurations.
+ * For complex or hierarchical configurations, we can use application.yml.
+ * For advanced logging configurations, we can use XML files.
+
 ===========================
 Important Note:
  *
