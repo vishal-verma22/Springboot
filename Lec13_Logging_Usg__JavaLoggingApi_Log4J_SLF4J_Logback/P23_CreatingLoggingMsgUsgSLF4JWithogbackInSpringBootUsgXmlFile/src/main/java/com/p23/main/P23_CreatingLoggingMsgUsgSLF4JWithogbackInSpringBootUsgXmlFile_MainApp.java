@@ -40,7 +40,7 @@ public class P23_CreatingLoggingMsgUsgSLF4JWithogbackInSpringBootUsgXmlFile_Main
             P23_CreatingLoggingMsgUsgSLF4JWithogbackInSpringBootUsgXmlFile_MainApp.class
         );
 
-        // Generating logging messages using SLF4J & Logback
+        // Generating logging messages using SLF4J 
         logger.debug("Debug message started");
         logger.warn("Warning message checking started");
         logger.info("Info message started");
