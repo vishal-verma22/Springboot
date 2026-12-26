@@ -1,8 +1,17 @@
 package com.p20.main;
 /*
- * ps
- 	Analazing the spring boot started default dependecy
- 	
+
+ * PS:
+ * To understand how to modify the default logging configuration
+ * provided by Spring Boot using the application.properties file,
+ * including changing logging levels for specific packages and
+ * customizing the console logging pattern.
+
+Note:
+ application.properties file is already provided by Spring Boot
+ in the src/main/resources folder.
+ We do not need to create it manually if it already exists.
+ We just need to modify the existing file as required.
  	
  * ======================================================
  * spring-boot-starter-logging dependency is already included
