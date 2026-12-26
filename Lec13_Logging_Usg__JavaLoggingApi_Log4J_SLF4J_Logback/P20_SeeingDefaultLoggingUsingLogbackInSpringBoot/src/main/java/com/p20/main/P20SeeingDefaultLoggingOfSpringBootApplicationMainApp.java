@@ -49,10 +49,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class P20SeeingDefaultLoggingUsingLogbackInSpringBootApplication {
+public class P20SeeingDefaultLoggingOfSpringBootApplicationMainApp {
 
 	public static void main(String[] args) {
-		SpringApplication.run(P20SeeingDefaultLoggingUsingLogbackInSpringBootApplication.class, args);
+		SpringApplication.run(P20SeeingDefaultLoggingOfSpringBootApplicationMainApp.class, args);
 	}
 
 }
