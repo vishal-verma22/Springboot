@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Modifying the default logging configuration using XML -->
+
+<configuration>
+
+    <!-- Root Logger: Sets the default logging level for all loggers -->
+    <root level="INFO">
+
+        <!-- Attaching Console Appender to Root Logger -->
+        <appender-ref ref="STDOUT" />
+
+    </root>
+
+
+    <!-- Console Appender: Displays log messages in the console -->
+    <appender name="STDOUT"
+              class="ch.qos.logback.core.ConsoleAppender">
+
+        <!-- Encoder: Defines the format of log messages -->
+        <encoder>
+
+            <pattern>
+                [%red(%-5level)] -[%green(%msg)] %d{HH:mm:ss.SSS} [%thread] %logger{36} - %n
+            </pattern>
+
+        </encoder>
+
+    </appender>
+
+
+    <!-- Setting INFO logging level for a specific package -->
+    <logger name="chapters.configuration" level="INFO" />
+
+    <!-- Setting DEBUG logging level for a specific class -->
+    <logger name="chapters.configuration.Foo" level="DEBUG" />
+
+</configuration>
