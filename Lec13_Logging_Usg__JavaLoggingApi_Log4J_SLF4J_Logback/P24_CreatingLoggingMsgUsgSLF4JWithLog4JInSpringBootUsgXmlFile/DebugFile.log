@@ -1,0 +1,42 @@
+26-12-2026 13:25:26 INFO  - Starting P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 32176 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:25:26 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:25:26 INFO  - Started P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp in 0.503 seconds (process running for 0.85)
+26-12-2026 13:25:26 INFO  - This is INFO message
+26-12-2026 13:25:26 WARN  - This is WARN message
+26-12-2026 13:25:26 ERROR - This is ERROR message
+26-12-2026 13:25:36 INFO  - Starting P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 7896 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:25:36 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:25:36 INFO  - Started P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp in 0.505 seconds (process running for 0.836)
+26-12-2026 13:25:36 INFO  - This is INFO message
+26-12-2026 13:25:36 WARN  - This is WARN message
+26-12-2026 13:25:36 ERROR - This is ERROR message
+26-12-2026 13:25:54 INFO  - Starting P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 21564 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:25:54 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:25:54 INFO  - Started P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp in 0.497 seconds (process running for 0.827)
+26-12-2026 13:25:54 INFO  - This is INFO message
+26-12-2026 13:25:54 WARN  - This is WARN message
+26-12-2026 13:25:54 ERROR - This is ERROR message
+26-12-2026 13:26:14 INFO  - Starting P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 30320 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:26:14 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:26:14 INFO  - Started P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp in 0.491 seconds (process running for 0.841)
+26-12-2026 13:26:14 INFO  - This is INFO message
+26-12-2026 13:26:14 WARN  - This is WARN message
+26-12-2026 13:26:14 ERROR - This is ERROR message
+26-12-2026 13:27:47 INFO  - Starting P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 19052 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:27:47 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:27:47 INFO  - Started P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile_MainApp in 0.482 seconds (process running for 0.813)
+26-12-2026 13:27:47 INFO  - This is INFO message
+26-12-2026 13:27:47 WARN  - This is WARN message
+26-12-2026 13:27:47 ERROR - This is ERROR message
+26-12-2026 13:39:09 INFO  - Starting P24_CreatingLoggingMsgUsgLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 9076 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:39:09 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:39:09 INFO  - Started P24_CreatingLoggingMsgUsgLog4JInSpringBootUsgXmlFile_MainApp in 0.506 seconds (process running for 0.867)
+26-12-2026 13:39:09 INFO  - This is INFO message
+26-12-2026 13:39:09 WARN  - This is WARN message
+26-12-2026 13:39:09 ERROR - This is ERROR message
+26-12-2026 13:40:03 INFO  - Starting P24_CreatingLoggingMsgUsgLog4JInSpringBootUsgXmlFile_MainApp using Java 21.0.12.1 with PID 27072 (D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile\target\classes started by vishal in D:\SpringBoot\Lec13_Logging_Usg__JavaLoggingApi_Log4J_SLF4J_Logback\P24_CreatingLoggingMsgUsgSLF4JWithLog4JInSpringBootUsgXmlFile)
+26-12-2026 13:40:03 INFO  - No active profile set, falling back to 1 default profile: "default"
+26-12-2026 13:40:03 INFO  - Started P24_CreatingLoggingMsgUsgLog4JInSpringBootUsgXmlFile_MainApp in 0.532 seconds (process running for 0.93)
+26-12-2026 13:40:03 INFO  - This is INFO message
+26-12-2026 13:40:03 WARN  - This is WARN message
+26-12-2026 13:40:03 ERROR - This is ERROR message
