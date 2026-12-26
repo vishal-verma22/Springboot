@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Configuration status="WARN">
+
+    <!-- Console aur File Appender configure kar rahe hain. -->
+    <Appenders>
+
+        <!-- Console Appender: Console par log messages display karega. -->
+        <Console name="Console" target="SYSTEM_OUT">
+
+            <PatternLayout
+                pattern="[%-5level] %d{HH:mm:ss.SSS} [%t] %c{1} - %msg%n"/>
+
+        </Console>
+
+        <!-- File Appender: Log messages ko file mein store karega. -->
+        <File name="File" fileName="DebugFile.log">
+
+            <PatternLayout
+                pattern="%d{dd-MM-yyyy HH:mm:ss} %-5level - %msg%n"/>
+
+        </File>
+
+    </Appenders>
+
+    <!-- Root Logger: INFO aur usse higher level ke messages allow karega. -->
+    <Loggers>
+
+        <Root level="INFO">
+
+            <!-- Root Logger ko Console aur File Appender se connect kar rahe hain. -->
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+
+        </Root>
+
+    </Loggers>
+
+</Configuration>
