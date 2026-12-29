@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class P1PrgmUsgAopConceptApplicationTests {
+class P1_PrgmUsgAOPUsgAspectAndBeforeAnnotation_MainAppTests {
 
 	@Test
 	void contextLoads() {
