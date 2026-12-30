@@ -64,7 +64,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.EnableAspectJAutoProxy;
 
-import com.p2.main.service.P1_TransactionService;
+import com.p2.main.service.P2_TransactionService;
 
 @SpringBootApplication
 
@@ -73,7 +73,7 @@ public class P2_PrgmOfAOPUsgAfterAspectAndBeforeAnnotation_MainApp {
 	public static void main(String[] args) {
 		ApplicationContext context = SpringApplication.run(P2_PrgmOfAOPUsgAfterAspectAndBeforeAnnotation_MainApp.class,
 				args);
-		P1_TransactionService transaction = context.getBean(P1_TransactionService.class);
+		P2_TransactionService transaction = context.getBean(P2_TransactionService.class);
 		transaction.upiTransaction();
 		transaction.internetBankingTransaction();
 		transaction.mobileBankingTransaction();;

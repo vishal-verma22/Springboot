@@ -33,7 +33,7 @@ package com.p2.main.service;
 import org.springframework.stereotype.Service;
 
 @Service
-public class P1_TransactionService {
+public class P2_TransactionService {
 
 	public void upiTransaction() {
 
