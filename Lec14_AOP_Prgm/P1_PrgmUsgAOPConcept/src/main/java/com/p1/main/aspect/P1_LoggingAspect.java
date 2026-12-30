@@ -20,7 +20,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class P1_LoggingAspect {
 	//Syntax
-		//execution(return_type Package name.class_name.method_name(parameters))
+			//execution(return_type Package name.class_name.method_name(parameters))
 	// Single method ke liye Pointcut Expression define karte hai.
 
 	// Agar ek se jyada methods ko match karna hai,
