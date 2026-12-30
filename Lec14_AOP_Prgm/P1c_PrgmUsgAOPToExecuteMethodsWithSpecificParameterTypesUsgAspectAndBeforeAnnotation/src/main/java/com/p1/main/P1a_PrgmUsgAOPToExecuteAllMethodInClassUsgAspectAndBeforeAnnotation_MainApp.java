@@ -1,17 +1,19 @@
 package com.p1.main;
 
 /*
- 
  * PS:
- * Develop a Spring Boot program to demonstrate
- * Aspect-Oriented Programming (AOP) using @Aspect
- * and @Before annotations to execute logging code
- * before every method of a specific service class.
- * 
- * To Execute every method synatx
- * 	=>use star(*) in place of method name
- *  =>@Before("execution(* com.p1.main.service.P1_TransactionService.*())")
- 
+ * 	Develop a Spring Boot program to demonstrate
+ * 	Aspect-Oriented Programming (AOP) using @Aspect
+ * 	and @Before annotations to execute logging code
+ * 	before methods having specific parameter types
+ * 	in a service class.
+ *
+ * To execute methods with specific parameter types:
+ 	=> Specify the method name along with its parameter type.
+ 	=> Use || (OR) operator to match multiple methods.
+ * Example:
+ * 	@Before("execution(* com.p1.main.service.P1_TransactionService.upiTransaction(int)) || execution(* com.p1.main.service.P1_TransactionService.internetBankingTransaction(String))")
+
  =========================================================
  
  * Create a Service class containing multiple transaction methods.
