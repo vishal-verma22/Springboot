@@ -58,13 +58,14 @@ import com.p3.utility.P3_JDBC_Utility;
 public class P3_JDBC_prgm_usg_UtilityClassApproach_MainApp {
 
 	public static void main(String[] args) {
+		PreparedStatement ps =null; 
 
 		try {
 			Connection con = P3_JDBC_Utility.getConnection();
 
 			String sqlQuery = "delete from person where id=?";
 
-			PreparedStatement ps = con.prepareStatement(sqlQuery);
+			ps= con.prepareStatement(sqlQuery);
 			Scanner sc = new Scanner(System.in);
 			{
 
@@ -89,6 +90,14 @@ public class P3_JDBC_prgm_usg_UtilityClassApproach_MainApp {
 			e.printStackTrace();
 
 		} finally {
+			  try {
+			        if (ps != null) {
+			            ps.close();
+			        }
+			    } catch (SQLException e) {
+			        e.printStackTrace();
+			    }
+
 
 			P3_JDBC_Utility.closeConnection();
 
