@@ -3,8 +3,7 @@ package com.p5.main;
 /*
  * PS:
  *
- * Develop a JDBC program using Batch
- * Updation with Statement.
+ * Develop a JDBC program using Batch Updation with Statement.
  *
  * Perform multiple SQL operations such as
  * INSERT, UPDATE and DELETE in a single batch.
@@ -48,9 +47,10 @@ public class P4_JDBC_Usg_BatchUpdation_With_Statement {
 			 * 
 			 * 
 			 */
+			st.addBatch("delete from person where id=101");
+
 			st.addBatch("insert into person values(101, 'Rahul', 25, 8562354, 'rahul101@gmail.com')");
 			st.addBatch("update person set name='Amit' where id=2");
-			st.addBatch("delete from person where id=3");
 
 			int[] result = st.executeBatch();
 
