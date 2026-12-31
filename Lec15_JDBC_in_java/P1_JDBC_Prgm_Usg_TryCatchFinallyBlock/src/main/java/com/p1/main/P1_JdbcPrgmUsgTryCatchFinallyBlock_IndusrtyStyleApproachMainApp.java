@@ -26,6 +26,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
+import java.sql.SQLIntegrityConstraintViolationException;
 import java.util.Scanner;
 
 import org.springframework.boot.SpringApplication;
@@ -103,6 +104,9 @@ public class P1_JdbcPrgmUsgTryCatchFinallyBlock_IndusrtyStyleApproachMainApp {
 				System.out.println("Failed to insert Record");
 
 			}
+
+		} catch (SQLIntegrityConstraintViolationException e) {
+			System.out.println("Duplicate ID! Record already exists.");
 
 		} catch (ClassNotFoundException | SQLException e) {
 
