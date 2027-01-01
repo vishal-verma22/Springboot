@@ -6,6 +6,9 @@ package com.p9.main;
  * Develop a JDBC program to insert a record into the
  * MySQL database using HikariCP DataSource so we can
  * use  connection pooling .
+ * 
+ * NOTE:
+ * 	Need both JDBC and HikariCP jar files 
 
  */
 
